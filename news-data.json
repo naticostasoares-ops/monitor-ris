@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03T12:58:56.296Z",
+  "updatedAt": "2026-12-04T08:29:33.548Z",
   "periodUsed": "3M",
-  "count": 222,
+  "count": 213,
   "linkVerificationStats": {
     "checkedThisRun": 40,
     "active": 40,
@@ -10,7 +10,423 @@
   },
   "articles": [
     {
-      "id": "gdelt-7wln2fs",
+      "id": "gdelt-v4o3huc",
+      "title": "Câmara aprova PL das big techs ; texto amplia poderes do Cade sobre plataformas digitais",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/camara-aprova-pl-das-big-techs-texto-amplia-poderes-do-cade-sobre-plataformas-digitais/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Câmara aprova PL das big techs ; texto amplia poderes do Cade sobre plataformas digitais",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-zk31boi",
+      "title": "Nova matriz",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/economia/nova-matriz/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Nova matriz",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-7p4aah1",
+      "title": "Às favas os escrúpulos",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/mundo/as-favas-os-escrupulos/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Às favas os escrúpulos",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-t918vd4",
+      "title": "PF e PRF serão comandadas pelo futuro Ministério da Segurança Pública",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/pf-e-prf-serao-comandadas-pelo-futuro-ministerio-da-seguranca-publica/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "PF e PRF serão comandadas pelo futuro Ministério da Segurança Pública",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-ccl4lqn",
+      "title": "Da tradio e da terra",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/cultura/da-tradicao-e-da-terra/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Da tradio e da terra",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-ytak28e",
+      "title": "Cabeças de papel",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/cabecas-de-papel-2/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Cabeças de papel",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-53e5dh3",
+      "title": "Cúpula de um só",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/mundo/cupula-de-um-so/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Cúpula de um só",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-rna7ga7",
+      "title": "Le Pen diz que revogará o reconhecimento da Palestina se vencer a eleio na França",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/mundo/le-pen-diz-que-revogara-o-reconhecimento-da-palestina-se-vencer-a-eleicao-na-franca/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Le Pen diz que revogará o reconhecimento da Palestina se vencer a eleio na França",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-m1ztpae",
+      "title": "Com um quê de trupe",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/cultura/com-um-que-de-trupe/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Com um quê de trupe",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-j27o8cq",
+      "title": "A escritora dos grandes feitos",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/cultura/a-escritora-dos-grandes-feitos/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "A escritora dos grandes feitos",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-tdxnz0y",
+      "title": "O embate entre Bia Lula e Lindbergh Farias sobre o ajuste fiscal",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/bia-lula-e-lindbergh-farias-trocam-farpas-nas-redes-sociais-em-debate-sobre-ajuste-fiscal/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "O embate entre Bia Lula e Lindbergh Farias sobre o ajuste fiscal",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-nl4arq1",
+      "title": "Parente é serpente",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/parente-e-serpente-2/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Parente é serpente",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-574o750",
+      "title": "Fachin dá 10 dias para PF complementar relatórios sobre ministros no Caso Master",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/justica/fachin-da-10-dias-para-pf-complementar-relatorios-sobre-ministros-no-caso-master/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Fachin dá 10 dias para PF complementar relatórios sobre ministros no Caso Master",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-dnuqxmg",
+      "title": "Mendonça decide prorrogar inquéritos sobre Lulinha",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/justica/mendonca-decide-prorrogar-inqueritos-sobre-lulinha/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Mendonça decide prorrogar inquéritos sobre Lulinha",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-csjwfdy",
+      "title": "Instituto Vladimir Herzog pede julgamento presencial da Lei da Dosimetria no STF",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/justica/instituto-vladimir-herzog-pede-julgamento-presencial-da-lei-da-dosimetria-no-stf/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Instituto Vladimir Herzog pede julgamento presencial da Lei da Dosimetria no STF",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-x75wrv3",
+      "title": "Os primeiros resultados do acordo Mercosul - União Europeia",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/mundo/mercosul-e-ue-comemoram-resultados-iniciais-de-tratado-de-livre-comercio/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Os primeiros resultados do acordo Mercosul - União Europeia",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-9h5rh3w",
+      "title": "Nordeste sobrenatural",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/cultura/nordeste-sobrenatural/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Nordeste sobrenatural",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-2aa1f2p",
+      "title": "TSE autoriza Avante a entrar na federação de PRD e Solidariedade",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/ministra-do-tse-autoriza-avante-a-entrar-na-federacao-de-prd-e-solidariedade/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "TSE autoriza Avante a entrar na federação de PRD e Solidariedade",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-no782yr",
+      "title": "Clube do bolinha",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/justica/clube-do-bolinha-2/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Clube do bolinha",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-4wc9he0",
+      "title": "Direto do mangue",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/direto-do-mangue/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Direto do mangue",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-cwcfid6",
+      "title": "O banqueiro do povo ?",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/editorial/o-banqueiro-do-povo/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "O banqueiro do povo ?",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-8vx4hoq",
+      "title": "Mensagens das Escrituras – CartaCapital",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/publieditorial/mensagens-das-escrituras/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Mensagens das Escrituras – CartaCapital",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-4ibvc2w",
+      "title": "Tem banana em casa ? Aprenda a fazer uma panqueca americana proteica",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/receitas/tem-banana-em-casa-aprenda-a-fazer-uma-panqueca-americana-proteica/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Tem banana em casa ? Aprenda a fazer uma panqueca americana proteica",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-2j61vfr",
+      "title": "GCM afasta agente que atingiu padre Júlio com spray , mas mantém suas funções administrativas",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/sociedade/gcm-afasta-agente-que-atingiu-padre-julio-com-spray-mas-mantem-suas-funcoes-administrativas/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "GCM afasta agente que atingiu padre Júlio com spray , mas mantém suas funções administrativas",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-zqgrf7u",
+      "title": "Projeto contra tráfico de animais abre exceo para agropecuária e deputado pede veto a Lula",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/projeto-contra-trafico-de-animais-abre-excecao-para-agropecuaria-e-deputado-pede-veto-a-lula/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Projeto contra tráfico de animais abre exceo para agropecuária e deputado pede veto a Lula",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-fpwlpbi",
+      "title": "Lula vai ao Uruguai para cúpula do Mercosul em meio a tensão com Milei",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/lula-vai-ao-uruguai-para-cupula-do-mercosul-em-meio-a-tensao-com-milei/",
+      "publishedAtStr": "2026-12-03T21:30:00Z",
+      "publishedAtTs": 1796333400000,
+      "rawContent": "Lula vai ao Uruguai para cúpula do Mercosul em meio a tensão com Milei",
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
+    },
+    {
+      "id": "gdelt-pfeki2k",
       "title": "Ala do PL tenta emplacar um adversário para Motta na disputa pela Câmara",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -26,7 +442,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-aqocdek",
+      "id": "gdelt-vb9prlt",
       "title": "O aceno de Motta e Alcolumbre a Alckmin , futuro ministro da Segurança Pública",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -42,7 +458,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-r5o286j",
+      "id": "gdelt-6hxjsqm",
       "title": "Força - tarefa da Interpol vai atuar nos 12 países da América do Sul",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -58,7 +474,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-dcd5xgm",
+      "id": "gdelt-sugwlwx",
       "title": "Megainvestidor Warren Buffett morre aos 96 anos",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -74,7 +490,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-167tffc",
+      "id": "gdelt-18wofdk",
       "title": "TSE volta a julgar decisão de Nunes Marques contra Lula",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -90,7 +506,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-2gusxsa",
+      "id": "gdelt-dlef3ld",
       "title": "Brasil prorroga iseno de visto para chineses até 2028",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -106,7 +522,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-wsbyiha",
+      "id": "gdelt-tbqj589",
       "title": "PT deve propor ajuste fiscal de R$ 1 tri , com corte de emendas e aposentadorias de militares",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -122,7 +538,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-8ykigqm",
+      "id": "gdelt-t9xb870",
       "title": "Venezuela concede nova licença de exploração de gás à britânica BP",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -138,7 +554,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-mbealrn",
+      "id": "gdelt-7wnax60",
       "title": "Nunca parou de aprender e ensinar : sucessor de Buffett publica carta de despedida",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -154,7 +570,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-610vqn7",
+      "id": "gdelt-wi9gtgt",
       "title": "Morre Warren Buffett , o investidor mais influente de todos os tempos , aos 96 anos",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -170,7 +586,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-3mm5gjv",
+      "id": "gdelt-qd3l05f",
       "title": "A rotina frugal de Buffett : McDonald , casa em Omaha e os hábitos que viraram lenda",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -186,7 +602,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-lgu90lp",
+      "id": "gdelt-fhq530b",
       "title": "Warren era único : de Tim Cook a Bill Gates , líderes homenageiam Buffett",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -202,7 +618,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-e3dt8i9",
+      "id": "gdelt-fy2agbl",
       "title": "Como fica a Berkshire Hathaway sem Buffett ?",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -218,7 +634,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-r75nws0",
+      "id": "gdelt-agr0ruj",
       "title": "Warren Buffett em 20 frases : o que  Oráculo de Omaha  ensinou sobre dinheiro e a vida",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -234,7 +650,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-14l6nxi",
+      "id": "gdelt-jtyydgi",
       "title": "Dias antes de morrer , Buffett doou US$ 5 , 4 bi e deixou um recado sobre generosidade",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -250,7 +666,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-90vfdsq",
+      "id": "gdelt-ulqk9k5",
       "title": "Durigan sobre desafios de Lula : governabilidade , clima externo , segurança e economia",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -266,7 +682,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-ryfkn4z",
+      "id": "gdelt-4ipyqty",
       "title": "Preço das passagens aéreas cai no Brasil , mas sobe para viagens internacionais",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -282,7 +698,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-xulkcpt",
+      "id": "gdelt-h6vkxlo",
       "title": "Não agradou ? Ibovespa fecha com fortes perdas de 2 , 08 % com fala de Trabuco em foco",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -298,7 +714,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-zjuhch9",
+      "id": "gdelt-uivccp9",
       "title": "Morre Michael Caine , ícone do cinema britânico e vencedor de dois Oscars , aos 93",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -314,7 +730,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-7vipgwr",
+      "id": "gdelt-qwqf8xm",
       "title": "Governo vai incentivar produo de insetos comestíveis ? Entenda o Plano Clima",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -330,7 +746,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-cx0o1zf",
+      "id": "gdelt-qkl7uep",
       "title": "Paraguai ordena prisão da ex - primeira - dama em investigação sobre lavagem de dinheiro",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -346,7 +762,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-e1uo0nk",
+      "id": "gdelt-zm0ydg0",
       "title": "BBAS3 , ITUB4 em recuperação ; PETR4 , VALE3 pressionadas : o que esperar das aes ?",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -362,7 +778,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-mc6e0p8",
+      "id": "gdelt-b34d0o1",
       "title": "Eleições na Espanha : direita tem maioria absoluta no país e encerra era Sánchez",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -378,7 +794,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-41bbdwm",
+      "id": "gdelt-4ft1btt",
       "title": "No dia seguinte à Black Friday 2026 , comércio eletrônico fatura 1 , 1 % menos que em 25",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -394,7 +810,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-94y86sj",
+      "id": "gdelt-90qphxg",
       "title": "Trabuco diz que enfrentar juro alto é central para reduzir o Custo Brasil",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -410,7 +826,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-vaizz9t",
+      "id": "gdelt-12bnori",
       "title": "Mercado pode dar a Lula o  direito da dúvida , diz Rogério Xavier , da SPX",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -426,7 +842,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-juaqbp4",
+      "id": "gdelt-dkfj6o2",
       "title": "13º salário : começa a ser pago nesta segunda ; veja quanto você pode receber",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -442,7 +858,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-b9zqgc5",
+      "id": "gdelt-dz21c35",
       "title": "Pesquisa indica vitória da oposio na Espanha e possibilidade de maioria com a extrema - direita",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -458,7 +874,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-02etaq1",
+      "id": "gdelt-5oej0l4",
       "title": "GLP - 1 : XP atualiza projeções para farmácias com chegada de alternativas mais baratas",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -474,7 +890,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-f8e6g6z",
+      "id": "gdelt-lqo1et9",
       "title": "Da bolha de IA à China : os 10 maiores riscos para seus investimentos em 2027",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -490,7 +906,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-flpzhj4",
+      "id": "gdelt-7p6z32h",
       "title": "Direita deve conquistar maioria na Espanha e encerrar era Sánchez , aponta sondagem",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -506,7 +922,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-nsdw4yd",
+      "id": "gdelt-we9t14l",
       "title": "Calendário econômico da semana : PIB no Brasil e emprego nos EUA são destaques",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -522,7 +938,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-qij5d24",
+      "id": "gdelt-ipte04b",
       "title": "Associação critica fala de Lula sobre FHC :  Quem vive com demência não é morto - vivo",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -538,7 +954,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-yldsl8d",
+      "id": "gdelt-3wdm37o",
       "title": "Economias emergentes ultrapassarão desenvolvidas até 2034 , diz estudo",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -554,7 +970,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-su35b2t",
+      "id": "gdelt-o4ffujx",
       "title": "Padilha sobre seguir no Ministério da Saúde :  Quem decide é o presidente",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -570,7 +986,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-muijevr",
+      "id": "gdelt-usqk5ns",
       "title": "Fundo do Mubadala faz oferta para elevar participação na Kepler Weber a até 45 %",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -586,7 +1002,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-fv8502p",
+      "id": "gdelt-wrvvsiv",
       "title": "Ataques deixam seis mortos na Ucrânia e na Rússia , que diz ter abatido mais de 1 . 000 drones",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -602,7 +1018,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-qtbsj4b",
+      "id": "gdelt-57qog00",
       "title": "Rússia diz ter atacado fábrica da Philip Morris na Ucrânia",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -618,7 +1034,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-gsic68d",
+      "id": "gdelt-e337n0e",
       "title": "Pela 1ª vez , Israel pedirá pena de morte para um palestino",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -634,7 +1050,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-n5b3yfc",
+      "id": "gdelt-wwzt5q0",
       "title": "Pior epidemia de ebola da história da República Democrática do Congo supera 6 mil mortes",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -650,7 +1066,7 @@
       "lastChecked": 1796302717038
     },
     {
-      "id": "gdelt-tioiyb6",
+      "id": "gdelt-3g1ju27",
       "title": "Não aceitamos anistia , afirma presidente do PT",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -662,11 +1078,11 @@
       "publishedAtStr": "2026-11-29T19:30:00Z",
       "publishedAtTs": 1795980600000,
       "rawContent": "Não aceitamos anistia , afirma presidente do PT",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-slt1uh7",
+      "id": "gdelt-tkpbqdz",
       "title": "Espanha tem maior participação nas eleições em 40 anos",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -678,11 +1094,11 @@
       "publishedAtStr": "2026-11-29T19:30:00Z",
       "publishedAtTs": 1795980600000,
       "rawContent": "Espanha tem maior participação nas eleições em 40 anos",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-2i6g85b",
+      "id": "gdelt-2oefa55",
       "title": "Mike Love , cofundador dos Beach Boys , morre aos 85 anos",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -694,11 +1110,11 @@
       "publishedAtStr": "2026-11-29T19:30:00Z",
       "publishedAtTs": 1795980600000,
       "rawContent": "Mike Love , cofundador dos Beach Boys , morre aos 85 anos",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-xzd0nma",
+      "id": "gdelt-cjnt4if",
       "title": "Valdemar da Costa Neto afirma que vai se reunir com Lula para discutir anistia a golpistas",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -710,11 +1126,11 @@
       "publishedAtStr": "2026-11-29T14:45:00Z",
       "publishedAtTs": 1795963500000,
       "rawContent": "Valdemar da Costa Neto afirma que vai se reunir com Lula para discutir anistia a golpistas",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-armijdg",
+      "id": "gdelt-3wrcteh",
       "title": "Já está planejando a ceia de Natal ? Confira 3 receitas de sobremesas deliciosas",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -726,11 +1142,11 @@
       "publishedAtStr": "2026-11-29T14:45:00Z",
       "publishedAtTs": 1795963500000,
       "rawContent": "Já está planejando a ceia de Natal ? Confira 3 receitas de sobremesas deliciosas",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-blh0m9q",
+      "id": "gdelt-drfbeks",
       "title": "Reunião entre Netanyahu e Eisenkot para formação de governo de unidade em Israel termina sem acordo",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -742,11 +1158,11 @@
       "publishedAtStr": "2026-11-29T14:45:00Z",
       "publishedAtTs": 1795963500000,
       "rawContent": "Reunião entre Netanyahu e Eisenkot para formação de governo de unidade em Israel termina sem acordo",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-7qyt08g",
+      "id": "gdelt-x6ghabq",
       "title": "Bombardeios em Mianmar deixam cerca de 50 mortos durante o fim de semana",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -758,11 +1174,11 @@
       "publishedAtStr": "2026-11-29T14:45:00Z",
       "publishedAtTs": 1795963500000,
       "rawContent": "Bombardeios em Mianmar deixam cerca de 50 mortos durante o fim de semana",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-m7qr798",
+      "id": "gdelt-76xpft2",
       "title": "Espanha vai às urnas em eleio legislativa que pode fortalecer a guinada à direita na Europa",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -774,11 +1190,11 @@
       "publishedAtStr": "2026-11-29T14:45:00Z",
       "publishedAtTs": 1795963500000,
       "rawContent": "Espanha vai às urnas em eleio legislativa que pode fortalecer a guinada à direita na Europa",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-qhu6o4u",
+      "id": "gdelt-1bu3abq",
       "title": "Espanha vai às urnas com Sánchez acuado , PP na liderança e ultradireita fortalecida",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -790,11 +1206,11 @@
       "publishedAtStr": "2026-11-29T14:15:00Z",
       "publishedAtTs": 1795961700000,
       "rawContent": "Espanha vai às urnas com Sánchez acuado , PP na liderança e ultradireita fortalecida",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-3gnu9lx",
+      "id": "gdelt-uh41ggq",
       "title": "Entre protestos contra alto custo de vida , Espanha decide primeiro - ministro em eleições antecipadas",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -806,11 +1222,11 @@
       "publishedAtStr": "2026-11-29T10:30:00Z",
       "publishedAtTs": 1795948200000,
       "rawContent": "Entre protestos contra alto custo de vida , Espanha decide primeiro - ministro em eleições antecipadas",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-qkzgo7o",
+      "id": "gdelt-lago0kk",
       "title": "Escolhi músicas que me atravessaram : Bia Negri mergulha em temas densos em  Desperto",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -822,11 +1238,11 @@
       "publishedAtStr": "2026-11-29T09:45:00Z",
       "publishedAtTs": 1795945500000,
       "rawContent": "Escolhi músicas que me atravessaram : Bia Negri mergulha em temas densos em  Desperto",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-czga2zy",
+      "id": "gdelt-dnx8w8a",
       "title": "Banco dos EUA fecha atividades , na maior falência do setor no país em dois anos",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -838,11 +1254,11 @@
       "publishedAtStr": "2026-11-28T22:30:00Z",
       "publishedAtTs": 1795905000000,
       "rawContent": "Banco dos EUA fecha atividades , na maior falência do setor no país em dois anos",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-r5edpua",
+      "id": "gdelt-2iaj5wq",
       "title": "Dois funcionários de Médicos Sem Fronteiras morrem em bombardeio israelense em Gaza",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -854,11 +1270,11 @@
       "publishedAtStr": "2026-11-28T21:15:00Z",
       "publishedAtTs": 1795900500000,
       "rawContent": "Dois funcionários de Médicos Sem Fronteiras morrem em bombardeio israelense em Gaza",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-i1wvf3c",
+      "id": "gdelt-pqyz4xb",
       "title": "A resposta de Milei sobre não ter sido convidado para posse de Lula",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -870,11 +1286,11 @@
       "publishedAtStr": "2026-11-28T21:15:00Z",
       "publishedAtTs": 1795900500000,
       "rawContent": "A resposta de Milei sobre não ter sido convidado para posse de Lula",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1796372947257
     },
     {
-      "id": "gdelt-icprjft",
+      "id": "gdelt-bvbqf9j",
       "title": "Terremoto de magnitude 5 atinge Los Angeles",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -890,7 +1306,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-sedulv8",
+      "id": "gdelt-2hfmput",
       "title": "Sánchez convoca eleitores espanhóis para barrar ultradireita",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -906,7 +1322,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ep3o14l",
+      "id": "gdelt-3d23f28",
       "title": "O novo ataque de Milei a Lula , após não ser convidado para posse",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -922,7 +1338,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-2o18469",
+      "id": "gdelt-6yd70e8",
       "title": "Trabuco na Fazenda não é estelionato eleitoral , e Lula começa a montar um  dream team , avalia Paulo Gala",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -938,7 +1354,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ge7bq8m",
+      "id": "gdelt-zqo0xe3",
       "title": "As desculpas de Lula à família de FHC por declaração no Rio",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -954,7 +1370,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-t4dfda5",
+      "id": "gdelt-7eq72w0",
       "title": "STF marca para dezembro análise sobre pautas - bomba",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -970,7 +1386,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-m88gk00",
+      "id": "gdelt-8xr8wuq",
       "title": "Em live com Janones , Lula defende Trabuco :  Terão muito orgulho",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -986,7 +1402,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-qaieq60",
+      "id": "gdelt-6o0g27f",
       "title": "Bombardeio atinge casamento em Mianmar e deixa 21 mortos",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1002,7 +1418,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-x2ungp1",
+      "id": "gdelt-vodlpm3",
       "title": "Lula pede desculpas a Fernando Henrique :  Cometi uma gafe muito ruim",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -1018,7 +1434,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-7fd93jr",
+      "id": "gdelt-lt3tofk",
       "title": "Reforma do Judiciário tem de começar pelas competências dos tribunais superiores , avalia Lenio Streck",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1034,7 +1450,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-19mgvqy",
+      "id": "gdelt-4fbbr4v",
       "title": "Tribunal do Mar nega solicitação argentina contra projeto petrolífero britânico nas Malvinas",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1050,7 +1466,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-7aqx7bk",
+      "id": "gdelt-luwc204",
       "title": "Agosto deixou de ser mês de férias na Borgonha",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1066,7 +1482,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-fezib2i",
+      "id": "gdelt-2a97y9m",
       "title": "O ataque de Flávio Bolsonaro a Dino por suspender suas emendas",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1082,7 +1498,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-yvvla57",
+      "id": "gdelt-00uykdm",
       "title": "Lula deveria insistir em Jorge Messias para o STF , avalia Pedro Serrano",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1098,7 +1514,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-nb80cpr",
+      "id": "gdelt-fnec18u",
       "title": "Explosão acidental perto de escola deixa 7 mortos no Afeganistão",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1114,7 +1530,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-kl2nlzn",
+      "id": "gdelt-enozy9c",
       "title": "Lula é quem ditará a política econômica , diz vice - líder do governo sobre Trabuco na Fazenda",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1130,7 +1546,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-2e6teyn",
+      "id": "gdelt-l5puqkw",
       "title": "Explosão em escola no Afeganistão deixa sete mortos e mais de 90 feridos",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -1146,7 +1562,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-j7o2n2p",
+      "id": "gdelt-njzn790",
       "title": "Ibovespa anda de lado , mas tem melhor semana desde o 1º turno ; dólar recua 4 %",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -1162,7 +1578,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-f5obf2o",
+      "id": "gdelt-twsl5qv",
       "title": "Padilha será mantido à frente da Saúde no quarto mandato de Lula",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -1178,7 +1594,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ehph3je",
+      "id": "gdelt-sco73ab",
       "title": "Aperol estreia no Brasil versão pronta do Spritz em garrafa long neck",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -1194,7 +1610,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-4iayvoy",
+      "id": "gdelt-5bsbzgg",
       "title": "Lula acerta ao escolher Trabuco , mas terá de dar apoio político ao ministro da Fazenda , diz Rubens Ricupero",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1210,7 +1626,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ehcz43m",
+      "id": "gdelt-kcyc2rh",
       "title": "Quem é Luiz Carlos Trabuco , o banqueiro que comandará a Fazenda no Lula 4",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1226,7 +1642,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-88y6cty",
+      "id": "gdelt-bgqzpfv",
       "title": "Conte comigo e com toda a minha equipe , diz Durigan após indicação de Trabuco",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1242,7 +1658,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-t10jn4r",
+      "id": "gdelt-of5dyo6",
       "title": "Toffoli será o relator de pedido para adiar reforma tributária",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1258,7 +1674,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-2mok6gz",
+      "id": "gdelt-pzi4b01",
       "title": "Trabuco aceita convite de Lula e será ministro da Fazenda no quarto mandato",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1274,7 +1690,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-09x7vks",
+      "id": "gdelt-wqldzdj",
       "title": "Iphan tomba prédio do DOI - Codi no Rio como marco da memória da ditadura",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -1290,231 +1706,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-n2svjt7",
-      "title": "Congresso argentino aprova reforma que impede Banco Central de financiar setor público",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/mundo/congresso-argentino-aprova-reforma-que-impede-banco-central-de-financiar-setor-publico/",
-      "publishedAtStr": "2026-11-27T01:45:00Z",
-      "publishedAtTs": 1795743900000,
-      "rawContent": "Congresso argentino aprova reforma que impede Banco Central de financiar setor público",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-jypf6n5",
-      "title": "Governo prorroga subsídio ao diesel por mais 30 dias",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/economia/governo-prorroga-subsidio-ao-diesel-por-mais-30-dias/",
-      "publishedAtStr": "2026-11-27T01:45:00Z",
-      "publishedAtTs": 1795743900000,
-      "rawContent": "Governo prorroga subsídio ao diesel por mais 30 dias",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-qzi2l7p",
-      "title": "Tem repolho em casa ? Aprenda a fazer uma salada coleslaw cremosa para o jantar",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/receitas/tem-repolho-em-casa-aprenda-a-fazer-uma-salada-coleslaw-cremosa-para-o-jantar/",
-      "publishedAtStr": "2026-11-27T01:45:00Z",
-      "publishedAtTs": 1795743900000,
-      "rawContent": "Tem repolho em casa ? Aprenda a fazer uma salada coleslaw cremosa para o jantar",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-5231ddz",
-      "title": "A reação desconfiada de Lindbergh à indicação de Trabuco para a Fazenda",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/politica/a-reacao-desconfiada-de-lindbergh-a-indicacao-de-trabuco-para-a-fazenda/",
-      "publishedAtStr": "2026-11-27T01:45:00Z",
-      "publishedAtTs": 1795743900000,
-      "rawContent": "A reação desconfiada de Lindbergh à indicação de Trabuco para a Fazenda",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-owjwr2w",
-      "title": "Escolha de Trabuco para a Fazenda divide lulistas e provoca críticas da oposio",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/politica/escolha-de-trabuco-para-a-fazenda-divide-lulistas-e-provoca-criticas-da-oposicao/",
-      "publishedAtStr": "2026-11-27T01:45:00Z",
-      "publishedAtTs": 1795743900000,
-      "rawContent": "Escolha de Trabuco para a Fazenda divide lulistas e provoca críticas da oposio",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-6znvzov",
-      "title": "Bolsonaro apresenta melhora , mas segue na UTI e sem previsão de alta",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/politica/bolsonaro-apresenta-melhora-mas-segue-na-uti-e-sem-previsao-de-alta/",
-      "publishedAtStr": "2026-11-27T01:45:00Z",
-      "publishedAtTs": 1795743900000,
-      "rawContent": "Bolsonaro apresenta melhora , mas segue na UTI e sem previsão de alta",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-vfc9zkp",
-      "title": "Cotado para premiê de Israel , Eisenkot anuncia acordo de coalizão com partido de esquerda",
-      "sourceName": "Veja Mundo",
-      "sourceUrl": "https://veja.abril.com.br/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://veja.abril.com.br/mundo/cotado-para-premie-de-israel-eisenkot-anuncia-acordo-de-coalizao-com-partido-de-esquerda/",
-      "publishedAtStr": "2026-11-26T22:15:00Z",
-      "publishedAtTs": 1795731300000,
-      "rawContent": "Cotado para premiê de Israel , Eisenkot anuncia acordo de coalizão com partido de esquerda",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-z585u3c",
-      "title": "Queda da Bolsa abre espaço para dividendos de até 20 % ao ano , vê XP Asset",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/onde-investir/queda-da-bolsa-abre-espaco-para-dividendos-de-ate-20-ao-ano-ve-xp-asset/",
-      "publishedAtStr": "2026-11-26T20:45:00Z",
-      "publishedAtTs": 1795725900000,
-      "rawContent": "Queda da Bolsa abre espaço para dividendos de até 20 % ao ano , vê XP Asset",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-hwdmz69",
-      "title": "Líder do PT diz que Trabuco  pode não ser a melhor opo  para Fazenda",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/politica/lider-do-pt-diz-que-trabuco-pode-nao-ser-a-melhor-opcao-para-fazenda/",
-      "publishedAtStr": "2026-11-26T20:45:00Z",
-      "publishedAtTs": 1795725900000,
-      "rawContent": "Líder do PT diz que Trabuco  pode não ser a melhor opo  para Fazenda",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-velxppf",
-      "title": "12 papéis sobem mais de 6 % em dia de euforia na Bolsa , com alívio dos juros futuros",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/mercados/12-papeis-sobem-mais-de-6-em-dia-de-euforia-na-bolsa-bbas3-mrve3/",
-      "publishedAtStr": "2026-11-26T20:45:00Z",
-      "publishedAtTs": 1795725900000,
-      "rawContent": "12 papéis sobem mais de 6 % em dia de euforia na Bolsa , com alívio dos juros futuros",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-8vmabjl",
-      "title": "IPCA - 15 surpreende para baixo e reforça aposta em Selic  parada  por mais tempo",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/economia/ipca-15-surpreende-para-baixo-e-reforca-aposta-em-selic-parada-por-mais-tempo/",
-      "publishedAtStr": "2026-11-26T14:45:00Z",
-      "publishedAtTs": 1795704300000,
-      "rawContent": "IPCA - 15 surpreende para baixo e reforça aposta em Selic  parada  por mais tempo",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-df6fmie",
-      "title": "Fora do Brasil , Flávio Bolsonaro indica R$ 79 milhões em emendas para 2027",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/politica/fora-do-brasil-flavio-bolsonaro-indica-r-79-milhoes-em-emendas-para-2027/",
-      "publishedAtStr": "2026-11-26T14:45:00Z",
-      "publishedAtTs": 1795704300000,
-      "rawContent": "Fora do Brasil , Flávio Bolsonaro indica R$ 79 milhões em emendas para 2027",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-6775ik1",
-      "title": "São Martinho : JPMorgan corta recomendação para venda após balanço ; ao cai",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/mercados/sao-martinho-jpmorgan-corta-recomendacao-para-venda-apos-balanco-acao-cai/",
-      "publishedAtStr": "2026-11-26T14:45:00Z",
-      "publishedAtTs": 1795704300000,
-      "rawContent": "São Martinho : JPMorgan corta recomendação para venda após balanço ; ao cai",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-j94ira7",
-      "title": "Quem são as mulheres cotadas para uma indicação de Lula ao STF",
-      "sourceName": "Valor Econômico",
-      "sourceUrl": "https://valor.globo.com/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal diário financeiro - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://valor.globo.com/politica/noticia/2026/11/26/quem-sao-as-mulheres-cotadas-para-uma-indicacao-de-lula-ao-stf.ghtml",
-      "publishedAtStr": "2026-11-26T05:15:00Z",
-      "publishedAtTs": 1795670100000,
-      "rawContent": "Quem são as mulheres cotadas para uma indicação de Lula ao STF",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-mkryv1v",
+      "id": "gdelt-ij2znqz",
       "title": "Comunidades religiosas de matriz africana entregam carta - compromisso a candidatas",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1530,7 +1722,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-xyd64wu",
+      "id": "gdelt-lgl0p4p",
       "title": "Brasil busca status de parceiro pleno da Asean : o que significa para as relações exteriores do país",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1546,7 +1738,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-khk020t",
+      "id": "gdelt-pz7pk22",
       "title": "Documentário do Brasil de Fato sobre Fidel estreia no Rio com debate sobre situação atual de Cuba",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1562,7 +1754,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-mpdsqrt",
+      "id": "gdelt-wql74tc",
       "title": "Paraná enfrenta sexta - feira ( 11 ) com tempestades mais intensas do ano , segundo Defesa Civil",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1578,7 +1770,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-06rsxrp",
+      "id": "gdelt-30v8e0s",
       "title": "Assessor do deputado distrital Iolando ( MDB - DF ) é alvo de investigação sobre o filme  Dark Horse",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1594,7 +1786,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-wcaeq8v",
+      "id": "gdelt-tmv1i0f",
       "title": "Interlocutor direto : o que as investigações da PF revelam sobre a relação de Flávio Bolsonaro com Daniel Vorcaro",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1610,7 +1802,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-dkiks4u",
+      "id": "gdelt-oivt0nk",
       "title": "PF detalha articulações de Vorcaro antes de ser preso e aponta que ex - banqueiro já sabia de operação",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1626,7 +1818,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-xma4l38",
+      "id": "gdelt-hou0vnf",
       "title": "Novos ônibus do Rio circulam sem bilhetagem de integração intermunicipal",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1642,7 +1834,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-igs8qs7",
+      "id": "gdelt-8b2syae",
       "title": "Lula sobre STF e Vorcaro :  que se apure tudo , doa a quem doer",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1658,7 +1850,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-dmnpf3h",
+      "id": "gdelt-zifi9ib",
       "title": "Putin participará da Cúpula dos Brics na Índia e confirma reunião com Dilma Rousseff",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1674,7 +1866,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-zq40ywd",
+      "id": "gdelt-10pxtqn",
       "title": "Lula sanciona iseno da  taxa das blusinha em compras até 50 dólares",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1690,7 +1882,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-o15s9qp",
+      "id": "gdelt-1mx4igx",
       "title": "Ex - marqueteiro e amigo de Flávio Bolsonaro é o terceiro maior doador do filme Dark Horse , aponta PF",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1706,7 +1898,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-885mzix",
+      "id": "gdelt-4kvctxg",
       "title": "Canetas emagrecedoras geraram uma constante  caça às gordura , diz autora de livro sobre o tema",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1722,7 +1914,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ffxv8dg",
+      "id": "gdelt-mohhl6v",
       "title": "Kremlin diz que Ucrânia  abriu caixa de pandora  com ataque a alvos civis",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1738,7 +1930,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-9owbt55",
+      "id": "gdelt-jznmcr4",
       "title": "Universalizar sem desproteger : os riscos da flexibilização do licenciamento ambiental e o impacto no saneamento",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1754,7 +1946,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-uobi7dz",
+      "id": "gdelt-4vbq37p",
       "title": "Frentes populares vão às ruas de BH contra  ao golpista  que tenta favorecer Flávio Bolsonaro",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1770,7 +1962,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-cc7vvuy",
+      "id": "gdelt-crxpw7t",
       "title": "Atlas / Bloomberg : Lula mantém vantagem no 1º turno ; 2º turno tem empate técnico",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1786,7 +1978,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-gzosiil",
+      "id": "gdelt-yqp4aj3",
       "title": "O livro se realiza no leitor , você imagina junto com o texto , diz escritor Jefferson Tenório",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1802,7 +1994,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-43kxd2j",
+      "id": "gdelt-3vbbkys",
       "title": "OAB não pode converter - se em instrumento de campanha eleitoral , diz Ordem Democrática do DF",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1818,7 +2010,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-uu8yfit",
+      "id": "gdelt-ahal8bs",
       "title": "Soninha Francine defende escala flexível de trabalho , integração na segurança e maior rigor ambiental",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1834,7 +2026,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-916k16m",
+      "id": "gdelt-w94bzel",
       "title": "Lula e PT cobram quebra de sigilo do caso Master enquanto Flávio Bolsonaro silencia",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1850,7 +2042,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-wgiyd71",
+      "id": "gdelt-ta2agd8",
       "title": "STF está fazendo de tudo para ser o protagonista das eleie , afirma cientista político",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1866,7 +2058,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-e124tab",
+      "id": "gdelt-ll8aqn3",
       "title": "Fuzil e seis armas de bolsonarista Mário Frias são apreendidos em operação sobre  Dark Horse ; PF apura crime de posse ilegal",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1882,7 +2074,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-zrq8t13",
+      "id": "gdelt-1269g30",
       "title": "Incêndio em navio de carga deixa 25 mortos na China",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1898,7 +2090,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-s6f32lp",
+      "id": "gdelt-kadnml3",
       "title": "Aquecimento global acelera frequência de catástrofes nos Himalaias , diz pesquisador chinês",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1914,7 +2106,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-4byce74",
+      "id": "gdelt-w0uf8jn",
       "title": "Xi Jinping confirma presença em cúpula do Brics na Índia em meio à reaproximação entre os países",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1930,7 +2122,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-0bmc5he",
+      "id": "gdelt-rja4pzi",
       "title": "Presidente de Cuba , Miguel Díaz - Canel , entrega Medalha da Amizade ao MST",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1946,7 +2138,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-vj6tqia",
+      "id": "gdelt-b6nfnjd",
       "title": "Ministro Flávio Dino derruba sigilo de decisão sobre  Dark Horse  e cita Mario Frias , Bia Kicis e Marcos Pollon , deputados do PL",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1962,7 +2154,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-hpyknaj",
+      "id": "gdelt-aas5xqu",
       "title": "Com graves problemas de saúde , Cilia Flores solicita prisão domiciliar nos Estados Unidos",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1978,7 +2170,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-84yer3x",
+      "id": "gdelt-zn1sv84",
       "title": "Preveno ao suicídio : profissionais de saúde destacam riscos com bets",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -1994,7 +2186,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-w2ir4gq",
+      "id": "gdelt-nkjd5b3",
       "title": "Dia do Cerrado : projeto no DF utiliza brincadeiras para estimular cuidado com o bioma",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2010,7 +2202,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-q46x6mo",
+      "id": "gdelt-ohw2h52",
       "title": "Pesquisa Real Time / Big Data aponta empate técnico entre Zucco e Juliana Brizola na disputa pelo governo do RS",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2026,7 +2218,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-t2n2maz",
+      "id": "gdelt-lb7wznw",
       "title": "Trabalhadores da Caixa anunciam greve nacional por tempo indeterminado a partir desta semana",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2042,7 +2234,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-qkkd75g",
+      "id": "gdelt-c2tyw3k",
       "title": "Conselho de Direitos Humanos da ONU exige fim do bloqueio dos EUA contra Cuba",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2058,7 +2250,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-795laie",
+      "id": "gdelt-e50kz21",
       "title": "Fachin convoca plenário do STF para analisar decisão de Mendonça sobre relação de Moraes com Vorcaro",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2074,7 +2266,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-moy1dos",
+      "id": "gdelt-hbblsaq",
       "title": "Estudo comprova que devastação na Amazônia ameaça segurança hídrica do Sul e Sudeste",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2090,7 +2282,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-swhy789",
+      "id": "gdelt-vnvpsmo",
       "title": "Mendonça aceita delação de empresário que enviou R$ 60 milhões a fundo ligado a Eduardo Bolsonaro",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2106,7 +2298,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-57ua8ap",
+      "id": "gdelt-0udm4k0",
       "title": "Em São Paulo , Instituto Baru oferece alimentação saudável direto do pequeno agricultor",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2122,7 +2314,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-afo8gj6",
+      "id": "gdelt-m1k52ci",
       "title": "Decisão de Mendonça mostrou uso político de estrutura do Estado a partir do STF , diz advogado",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2138,7 +2330,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-o97gy0h",
+      "id": "gdelt-izadsy6",
       "title": "O que pensa a juventude latino - americana de países governados pela direita sobre seus governos ?",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2154,7 +2346,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-o2l86g6",
+      "id": "gdelt-9pjsmd9",
       "title": "Debate eleitoral sumiu do mapa : Paulo Motoryn comenta ascensão de Augusto Cury e disputa no STF",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2170,7 +2362,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-5sb2bpa",
+      "id": "gdelt-60n4gcz",
       "title": "Fachin reage : presidente do STF derruba decisão de Mendonça e tira inquérito das Fake News de Moraes",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2186,7 +2378,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-0igia6d",
+      "id": "gdelt-68sbfh0",
       "title": "Dino fez o que presidente do STF deveria ter feito , avalia advogado e cientista político",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2202,7 +2394,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-cd1bmcl",
+      "id": "gdelt-jv1aaoz",
       "title": "O fascismo nos EUA só pode ser detido pelo povo estadunidense , diz cônsul de Cuba",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2218,7 +2410,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-urvhx92",
+      "id": "gdelt-rgk5hde",
       "title": "Eleições em MG : Cleitinho tem 32 %; Patrus e Kalil têm 11 %, diz Quaest",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2234,7 +2426,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-f39qw70",
+      "id": "gdelt-zxbl0ud",
       "title": "Dino reverte decisão de Mendonça e reintegra cúpula da Polícia Federal",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2250,7 +2442,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-fpv1idq",
+      "id": "gdelt-80fg7in",
       "title": "Agroecologia , justiça climática e resiliência hídrica são apresentadas por movimentos populares e órgãos públicos como estratégias de enfrentamento ao El Niño",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2266,7 +2458,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-wce8en8",
+      "id": "gdelt-091e60h",
       "title": "João Campos reduz distância , mas Raquel Lyra ainda venceria no 1º turno se eleio em Pernambuco fosse hoje , indica pesquisa Quaest",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2282,7 +2474,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-z77asob",
+      "id": "gdelt-bzzi4q1",
       "title": "Como a extrema direita constrói sua relação com as mulheres ?",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2298,7 +2490,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ngoo8va",
+      "id": "gdelt-fvmrssu",
       "title": "Eleições 2026 : candidaturas serão chamadas a assumir compromissos com água , clima e agricultura familiar na Paraíba",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2314,7 +2506,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-rx0961e",
+      "id": "gdelt-0rgwz90",
       "title": "Pequim reafirma laços estratégicos com Pyongyang no 78º aniversário da Coreia do Norte",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2330,7 +2522,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-986fkxh",
+      "id": "gdelt-aisjcam",
       "title": "Mulheres são 34 , 35 % das candidaturas no RS , mas avanço na representação política segue lento",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2346,7 +2538,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ojr9ugg",
+      "id": "gdelt-nyol6rf",
       "title": "RealTime Big Data : Michelle Bolsonaro ( PL ) tem 26 % na pesquisa para o Senado no DF",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2362,7 +2554,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-idnj8ry",
+      "id": "gdelt-0eej8bm",
       "title": "Lula cobra  quebra completa de sigilo  das investigações dos envolvidos no caso Master e volta a criticar vazamentos seletivos",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2378,7 +2570,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-or2xn2x",
+      "id": "gdelt-qa6nh9f",
       "title": "Ucrânia realiza ataque massivo com drones e deixa quatro mortos em cidade russa",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2394,7 +2586,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-h385ybe",
+      "id": "gdelt-3v1nkp7",
       "title": "OCX será espinha dorsal da Grande Eurásia , diz economista russo idealizador da moeda comum do Brics",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2410,7 +2602,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-8g7wa06",
+      "id": "gdelt-pk6va99",
       "title": "CVM multa Vorcaro em R$ 20 milhões por fraude em fundo imobiliário",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2426,7 +2618,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-6yxow2d",
+      "id": "gdelt-keb5esw",
       "title": "BookTok : Como o TikTok muda o consumo e a produo de livros",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2442,7 +2634,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-a2nyrym",
+      "id": "gdelt-4u862sk",
       "title": "Quaest no RJ : Eduardo Paes tem 39 % e Douglas Ruas , 18 %",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2458,7 +2650,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-otkyj2h",
+      "id": "gdelt-ykwoz0n",
       "title": "Como a PF construiu sua independência com apoio do PT e por que ela resiste a crises políticas",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2474,7 +2666,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-y0u5l2j",
+      "id": "gdelt-21b6bvz",
       "title": "Eleições SP : Tarcísio 42 %, Haddad 27 %, aponta Quaest",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2490,7 +2682,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-r4rfv1i",
+      "id": "gdelt-muvrwf2",
       "title": "40 anos de resistência camponesa : como o movimento Tèt Kole Ti Peyizan Ayisyen mobiliza a luta no Haiti",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2506,7 +2698,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-dp9rhot",
+      "id": "gdelt-a3k90ha",
       "title": "Em  total apoio  a Andrei Rodrigues , onze diretores da PF colocam cargos à disposio após André Mendonça afastá - lo",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2522,7 +2714,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-4c107x1",
+      "id": "gdelt-43m7db7",
       "title": "Há uma descredibilização das decisões do poder Judiciário , afirma advogado especialista em tribunais superiores",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2538,7 +2730,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-11wk3ly",
+      "id": "gdelt-mkf0q8u",
       "title": "AGU recorre ao STF contra o afastamento do diretor - geral da Polícia Federal decidido por André Mendonça",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2554,7 +2746,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-3bzut93",
+      "id": "gdelt-konnit5",
       "title": "Mendonça  aposta alto demai para interferir nas eleições , afirma cientista político",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2570,7 +2762,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-bhn7vyj",
+      "id": "gdelt-iit7fnz",
       "title": "Exposio no MAC USP reúne 53 anos de ilustrações cubanas em apoio à luta contra o imperialismo",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2586,7 +2778,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-l0iol97",
+      "id": "gdelt-79v479r",
       "title": "Marco Rubio chega à Colômbia e encontra De la Espriella no início de giro pela América Latina",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2602,7 +2794,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-uvlqaby",
+      "id": "gdelt-fmix17q",
       "title": "Candidato do PSTU ao Senado em SP defende escala 4×3 , reindustrialização e desmilitarização da PM",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2618,7 +2810,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-vyaccd1",
+      "id": "gdelt-t254384",
       "title": "Malafaia é muito midiático e distante da realidade dos pastores , diz membro de Frente Evangélica",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2634,7 +2826,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-xstnf7r",
+      "id": "gdelt-gornxf5",
       "title": "Reino Unido anuncia veto a produtos de assentamentos ilegais na Cisjordânia e acusa Israel de  limpeza étnica",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2650,7 +2842,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-7gwwiby",
+      "id": "gdelt-tpuoime",
       "title": "Pisa : Brasil reduz diferença para países ricos no desempenho escolar",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2666,7 +2858,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-85av4hy",
+      "id": "gdelt-5rwl7ll",
       "title": "Hungria expulsa dez diplomatas russos e Moscou promete resposta  dura",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2682,7 +2874,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-7e3f7av",
+      "id": "gdelt-cx7xyaf",
       "title": "Putin e Trump discutem resoluo da guerra da Ucrânia após visita de enviados dos EUA",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2698,7 +2890,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-h9a7ub1",
+      "id": "gdelt-2q19rze",
       "title": "Até que ponto os EUA já entraram na eleio brasileira ? Confira live exclusiva do Clube de Membros do BdF",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2714,7 +2906,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-nxd2uv6",
+      "id": "gdelt-m9q6vj0",
       "title": "Eleições 2026 : história , programa e lutas da classe trabalhadora",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2730,7 +2922,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-jb2kvjh",
+      "id": "gdelt-csu2kzy",
       "title": "Segunda Turma do STF forma maioria para afastar diretor - geral da PF",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2746,7 +2938,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-534s3gi",
+      "id": "gdelt-96slu28",
       "title": "Proposta sobre facções de Flávio Bolsonaro contraria candidatos do próprio PL e especialistas",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2762,7 +2954,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-wnmvwwy",
+      "id": "gdelt-sbxtu8c",
       "title": "Grito dos Excluídos defende soberania na eleio e vida das mulheres no Distrito Federal",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2778,7 +2970,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-tv14807",
+      "id": "gdelt-6ogb7hc",
       "title": "China endurece regras e responsabiliza criadores de deepfakes e clones de voz sem consentimento",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2794,7 +2986,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-pcbm2oc",
+      "id": "gdelt-oqquvx0",
       "title": "7 de setembro na Paulista : Flávio tenta se descolar de Vorcaro em ato com símbolos dos EUA e manifestantes pedindo interveno de Trump",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2810,7 +3002,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-vd3rsl2",
+      "id": "gdelt-ll64fis",
       "title": "Soberania se torna tema fulcral nas eleie , diz cientista política sobre discurso de Lula",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2826,7 +3018,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-z3qhjwo",
+      "id": "gdelt-oig6tjo",
       "title": "32º Grito dos Excluídos e Excluídas une moradia , terra e vida das mulheres nas ruas de Porto Alegre",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2842,7 +3034,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-oet8oyx",
+      "id": "gdelt-8nfcmn0",
       "title": "China atualiza para 43 mortos pelo desastre na fronteira com Nepal e centenas seguem desaparecidos",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2858,7 +3050,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-d0ig1lw",
+      "id": "gdelt-y30a885",
       "title": "Rússia e Coreia do Norte inauguram primeira ponte rodoviária entre os dois países",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2874,7 +3066,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-wfhuzav",
+      "id": "gdelt-llcd4ro",
       "title": "Kremlin : visita dos enviados dos EUA a Moscou e Kiev representa um  passo rumo à paz",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2890,7 +3082,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-7sa9t7m",
+      "id": "gdelt-w8ykeap",
       "title": "Sem o fim da escravidão , processo de independência no Brasil foi inacabado , diz historiador",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2906,7 +3098,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-zcbsmpe",
+      "id": "gdelt-p26soiq",
       "title": "Com chance de vitória da extrema direita , alta participação marca eleio em estado da Alemanha",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2922,7 +3114,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-fbud65s",
+      "id": "gdelt-gzkylra",
       "title": "Porta - voz iraniano promete respostas mais rápidas e fortes aos ataques dos Estados Unidos",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2938,7 +3130,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-y122zds",
+      "id": "gdelt-3oocp7b",
       "title": "Deltan Dallagnol divulga sigilo fiscal do ministro Cristiano Zanin , que pede responsabilização",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2954,7 +3146,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ak2wqrq",
+      "id": "gdelt-h6txs6w",
       "title": "Senado em Pernambuco : Marília Arraes mantém liderança ; Humberto Costa e Mendonça Filho empatam , mas bolsonarista aparece numericamente à frente , diz Real Time",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2970,7 +3162,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-hlc5q2a",
+      "id": "gdelt-08dvbzx",
       "title": "Cristãos se manifestam nas ruas do Recife , nesta segunda ( 7 ), em defesa da soberania e das vidas das mulheres",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -2986,7 +3178,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-vedgvrc",
+      "id": "gdelt-g2jagx2",
       "title": "Ataques israelenses deixam mortos e feridos no sul do Líbano em meio a negociações com EUA",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3002,7 +3194,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-mhmhp6v",
+      "id": "gdelt-5gazet0",
       "title": "Justiça paralisa lavra da Sigma Mineração até consulta a Quilombo do Baú em Araçuaí ( MG )",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3018,7 +3210,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-q2acpt2",
+      "id": "gdelt-onbat3y",
       "title": "Com atos em todo o país , 32º Grito dos Excluídos reivindica moradia e fim da escala 6×1",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3034,7 +3226,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-2wgnc1z",
+      "id": "gdelt-fwxpve5",
       "title": "Mestres Assis e Damião Calixto lançam álbum de toadas gravado em assentamento de Arcoverde",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3050,7 +3242,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ev6hfvy",
+      "id": "gdelt-3kaeh94",
       "title": "Governo do DF prevê R$ 40 , 8 milhões para comunicação digital ; valor inferior para cultura é alvo de críticas",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3066,7 +3258,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-kzicxjk",
+      "id": "gdelt-hfetx5v",
       "title": "Feira da Reforma Agrária tem Linn da Quebrada , Sarah Sampp e blocos de carnaval em BH",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3082,7 +3274,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-z8yp7ft",
+      "id": "gdelt-lfum14t",
       "title": "Caviar , adega e reforma de imóveis integram vantagens de Cláudio Castro no caso Refit , diz PF",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3098,7 +3290,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-oy5w7ax",
+      "id": "gdelt-t463kno",
       "title": "Grito dos Excluídos vai às ruas de João Pessoa neste 7 de setembro na defesa do trabalho e da soberania",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3114,7 +3306,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-vmm22qu",
+      "id": "gdelt-ee57tpw",
       "title": "No Dia da Amazônia , campanha pede que eleitor vote por floresta em pé",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3130,7 +3322,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ls7egd0",
+      "id": "gdelt-ic4srp3",
       "title": "Enviados dos EUA chegam a Moscou para negociações de paz",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3146,7 +3338,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ai1yg88",
+      "id": "gdelt-3tgzcfx",
       "title": "Movimentos do campo constroem plataforma comum para enfrentar agronegócio e defender territórios",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3162,7 +3354,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-x8l14ly",
+      "id": "gdelt-082xj5t",
       "title": "Grito dos Excluídos e Excluídas terá caminhada por moradia e vida das mulheres em Porto Alegre",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3178,7 +3370,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-90lzo8m",
+      "id": "gdelt-np0im4z",
       "title": "Projeto de palhaçaria leva arte e humanização à saúde pública de Curitiba",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3194,7 +3386,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-d0hk6ua",
+      "id": "gdelt-e4fgjo0",
       "title": "China intensifica a ajuda de emergência ao Nepal com terceiro envio aéreo e equipes de resgate",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3210,7 +3402,7 @@
       "lastChecked": null
     },
     {
-      "id": "gdelt-ej01drf",
+      "id": "gdelt-ykcnqz6",
       "title": "Ministro Edson Fachin deve levar crise do STF a julgamento no plenário",
       "sourceName": "Brasil de Fato",
       "sourceUrl": "https://www.brasildefato.com.br/",
@@ -3222,342 +3414,6 @@
       "publishedAtStr": "2026-09-05T19:00:00Z",
       "publishedAtTs": 1788634800000,
       "rawContent": "Ministro Edson Fachin deve levar crise do STF a julgamento no plenário",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-lqzng13",
-      "title": "Jaqueline Kambiwá :  Se nosso território sangra , nossos corpos , enquanto mulheres indígenas , são violados",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/podcast/brasil-de-fato-entrevista/2026/09/04/jaqueline-kambiwa-se-nosso-territorio-sangra-nossos-corpos-enquanto-mulheres-indigenas-sao-violados/",
-      "publishedAtStr": "2026-09-05T05:15:00Z",
-      "publishedAtTs": 1788585300000,
-      "rawContent": "Jaqueline Kambiwá :  Se nosso território sangra , nossos corpos , enquanto mulheres indígenas , são violados",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-4qeknoc",
-      "title": "Islândia é um dos países mais ricos da região e não tem interesse em entrar na União Europeia , diz analista",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/islandia-e-um-dos-paises-mais-ricos-da-regiao-e-nao-tem-interesse-em-entrar-na-uniao-europeia-diz-analista/",
-      "publishedAtStr": "2026-09-05T05:15:00Z",
-      "publishedAtTs": 1788585300000,
-      "rawContent": "Islândia é um dos países mais ricos da região e não tem interesse em entrar na União Europeia , diz analista",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-xv1hrlq",
-      "title": "Desfile de 7 de Setembro em Brasília começa às 9h na segunda - feira , com presença de Lula ; confira orientações",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/03/desfile-de-7-de-setembro-em-brasilia-comecara-as-9h-na-segunda-confira-as-orientacoes/",
-      "publishedAtStr": "2026-09-05T05:15:00Z",
-      "publishedAtTs": 1788585300000,
-      "rawContent": "Desfile de 7 de Setembro em Brasília começa às 9h na segunda - feira , com presença de Lula ; confira orientações",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-9jazqez",
-      "title": "Aleida Guevara relembra intimidade com Fidel e fala sobre futuro de Cuba em entrevista exclusiva ao BdF",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/aleida-guevara-relembra-intimidade-com-fidel-e-fala-sobre-futuro-de-cuba-em-entrevista-exclusiva-ao-bdf/",
-      "publishedAtStr": "2026-09-05T05:15:00Z",
-      "publishedAtTs": 1788585300000,
-      "rawContent": "Aleida Guevara relembra intimidade com Fidel e fala sobre futuro de Cuba em entrevista exclusiva ao BdF",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-56uxgf0",
-      "title": "Através da linguagem poética podemos falar de temas urgentes , afirma Lirinha , do Cordel do Fogo Encantado",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/atraves-da-linguagem-poetica-podemos-falar-de-temas-urgentes-afirma-lirinha-do-cordel-do-fogo-encantado/",
-      "publishedAtStr": "2026-09-05T05:15:00Z",
-      "publishedAtTs": 1788585300000,
-      "rawContent": "Através da linguagem poética podemos falar de temas urgentes , afirma Lirinha , do Cordel do Fogo Encantado",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-qw5vylc",
-      "title": "Os limites da mensagem : o que está por trás do último discurso de Milei sobre as Malvinas ?",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/os-limites-da-mensagem-o-que-esta-por-tras-do-ultimo-discurso-de-milei-sobre-as-malvinas/",
-      "publishedAtStr": "2026-09-05T00:30:00Z",
-      "publishedAtTs": 1788568200000,
-      "rawContent": "Os limites da mensagem : o que está por trás do último discurso de Milei sobre as Malvinas ?",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-2tecj28",
-      "title": "Eleições de 2026 – o Brasil à beira do precipício outra vez",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/colunista/paulo-nogueira-batista-jr/2026/09/04/eleicoes-de-2026-o-brasil-a-beira-do-precipicio-outra-vez/",
-      "publishedAtStr": "2026-09-05T00:30:00Z",
-      "publishedAtTs": 1788568200000,
-      "rawContent": "Eleições de 2026 – o Brasil à beira do precipício outra vez",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-rg67x69",
-      "title": "É preciso discutir segurança pública além da lógica punitivista , afirma coordenadora da Rede de Justiça Criminal",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/e-preciso-discutir-seguranca-publica-alem-da-logica-punitivista-afirma-coordenadora-da-rede-de-justica-criminal/",
-      "publishedAtStr": "2026-09-05T00:30:00Z",
-      "publishedAtTs": 1788568200000,
-      "rawContent": "É preciso discutir segurança pública além da lógica punitivista , afirma coordenadora da Rede de Justiça Criminal",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-kyzgfn3",
-      "title": "Estudantes e pesquisadores protestam na Fapesp contra novas regras de bolsas no exterior",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/estudantes-e-pesquisadores-protestam-na-fapesp-contra-novas-regras-de-bolsas-no-exterior/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Estudantes e pesquisadores protestam na Fapesp contra novas regras de bolsas no exterior",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-ftvou8z",
-      "title": "Precisamos de um projeto de país que não seja dinheiro , defende cientista climática do INPE",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/precisamos-de-um-projeto-de-pais-que-nao-seja-dinheiro-defende-cientista-climatica-do-inpe/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Precisamos de um projeto de país que não seja dinheiro , defende cientista climática do INPE",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-xzc377o",
-      "title": "Grito dos Excluídos 2026 reivindica  Mulheres Vivas e Soberania  na próxima segunda ( 7 ), em BH",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/grito-dos-excluidos-2026-reivindica-mulheres-vivas-e-soberania-na-proxima-segunda-7-em-bh/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Grito dos Excluídos 2026 reivindica  Mulheres Vivas e Soberania  na próxima segunda ( 7 ), em BH",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-e521hct",
-      "title": "Projeo na Central do Brasil pressiona Prefeitura do Rio por tarifa zero no Enem",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/projecao-na-central-do-brasil-pressiona-prefeitura-do-rio-por-tarifa-zero-no-enem/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Projeo na Central do Brasil pressiona Prefeitura do Rio por tarifa zero no Enem",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-n8lrq5t",
-      "title": "Chico Science e Josué de Castro : como o autor de  Geografia da Fome  influenciou o Manguebeat",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/podcast/bem-viver/2026/09/04/chico-science-e-josue-de-castro-como-o-autor-de-geografia-da-fome-influenciou-o-manguebeat/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Chico Science e Josué de Castro : como o autor de  Geografia da Fome  influenciou o Manguebeat",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-eav3bhw",
-      "title": "Guerra da Ucrânia : ataque de drone atinge prédio do Serviço de Segurança ucraniano em Kiev",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/guerra-da-ucrania-ataque-de-drone-atinge-predio-do-servico-de-seguranca-ucraniano-em-kiev/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Guerra da Ucrânia : ataque de drone atinge prédio do Serviço de Segurança ucraniano em Kiev",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-rixsvwi",
-      "title": "O que abre e o que fecha no feriado de 7 de Setembro ; rodízio de veículos fica suspenso em São Paulo",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/o-que-abre-e-o-que-fecha-no-feriado-de-7-de-setembro-rodizio-de-veiculos-fica-suspenso-em-sao-paulo/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "O que abre e o que fecha no feriado de 7 de Setembro ; rodízio de veículos fica suspenso em São Paulo",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-d55g7r0",
-      "title": "Mulheres do campo , da floresta e das águas ocupam Alagoa Grande para lançar a 8ª Marcha das Margaridas na PB nesta quinta ( 3 )",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/01/mulheres-do-campo-da-floresta-e-das-aguas-ocupam-alagoa-grande-para-lancar-a-8a-marcha-das-margaridas-na-pb-nesta-quinta-3/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Mulheres do campo , da floresta e das águas ocupam Alagoa Grande para lançar a 8ª Marcha das Margaridas na PB nesta quinta ( 3 )",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-qo25rvy",
-      "title": "Nova conjuntura mais adversa",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/colunista/valerio-arcary/2026/09/04/nova-conjuntura-mais-adversa/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Nova conjuntura mais adversa",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-y286tqw",
-      "title": "Não aprendemos a guardar dinheiro porque nossos pais foram ensinados a pagar conta , afirma Nath Finanças em palestra",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/03/nao-aprendemos-a-guardar-dinheiro-porque-nossos-pais-foram-ensinados-a-pagar-contas-afirma-nath-financas-em-palestra/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Não aprendemos a guardar dinheiro porque nossos pais foram ensinados a pagar conta , afirma Nath Finanças em palestra",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-rk7f8uf",
-      "title": "Augusto Cury cresce também em Pernambuco e Lula é o mais afetado , indica Real Time Big Data",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/augusto-cury-cresce-tambem-em-pernambuco-e-lula-e-o-mais-afetado-indica-real-time-big-data/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Augusto Cury cresce também em Pernambuco e Lula é o mais afetado , indica Real Time Big Data",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-wfk581e",
-      "title": "União Europeia suspende importação de carnes e produtos do Brasil e ameaça US$ 2 bi em exportações",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/04/uniao-europeia-suspende-importacao-de-carnes-e-produtos-do-brasil-e-ameaca-us-2-bi-em-exportacoes/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "União Europeia suspende importação de carnes e produtos do Brasil e ameaça US$ 2 bi em exportações",
-      "linkStatus": "unknown",
-      "lastChecked": null
-    },
-    {
-      "id": "gdelt-y3evign",
-      "title": "Empresa contratada pelo governo do DF repassou R$ 1 , 4 milhão a negócio ligado à família de Celina Leão",
-      "sourceName": "Brasil de Fato",
-      "sourceUrl": "https://www.brasildefato.com.br/",
-      "sourceType": "Jornal / Movimentos Sociais",
-      "sourceEditorial": "Mídia popular focada em Direitos Humanos e Sul Global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.brasildefato.com.br/2026/09/03/empresa-contratada-pelo-governo-do-df-repassou-r-14-milhao-a-negocio-ligado-a-familia-de-celina-leao/",
-      "publishedAtStr": "2026-09-04T20:00:00Z",
-      "publishedAtTs": 1788552000000,
-      "rawContent": "Empresa contratada pelo governo do DF repassou R$ 1 , 4 milhão a negócio ligado à família de Celina Leão",
       "linkStatus": "unknown",
       "lastChecked": null
     }
