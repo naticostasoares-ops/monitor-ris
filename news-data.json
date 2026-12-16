@@ -1,16 +1,32 @@
 {
-  "updatedAt": "2026-12-16T11:18:12.076Z",
+  "updatedAt": "2026-12-16T20:27:08.347Z",
   "periodUsed": "7d",
-  "count": 25,
+  "count": 26,
   "linkVerificationStats": {
-    "checkedThisRun": 25,
-    "active": 25,
+    "checkedThisRun": 1,
+    "active": 1,
     "broken": 0,
     "unknown": 0
   },
   "articles": [
     {
-      "id": "gdelt-6a535gi",
+      "id": "gdelt-gapskzo",
+      "title": "2026 pode ser o ano mais quente já registrado , diz serviço climático",
+      "sourceName": "Agência Brasil",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional",
+      "sourceType": "Agência Estatal",
+      "sourceEditorial": "Agência pública de notícias da EBC (Governo Federal)",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
+      "publishedAtStr": "2026-12-10T15:00:00Z",
+      "publishedAtTs": 1796914800000,
+      "rawContent": "2026 pode ser o ano mais quente já registrado , diz serviço climático",
+      "linkStatus": "active",
+      "lastChecked": 1797452827102
+    },
+    {
+      "id": "gdelt-2wvx641",
       "title": "Réu por violência doméstica , Lucas Bove , do PL , ameaça barrar monitoramento de agressores",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -26,7 +42,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-09cumsz",
+      "id": "gdelt-bd12xms",
       "title": "Alta de juros pelo Fed mostra influência cada vez menor de Trump sobre banco central",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -42,7 +58,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-qoageag",
+      "id": "gdelt-s8oi7ye",
       "title": "Time  escolhe o CEO da Anthropic , Dario Amodei , como personalidade do ano",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -58,7 +74,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-89lpiq0",
+      "id": "gdelt-7srcj4q",
       "title": "JPMorgan mantém cautela com autopeças e corta Marcopolo ( POMO4 ) para venda",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -74,7 +90,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-tkxkpip",
+      "id": "gdelt-66mysvk",
       "title": "Pedidos de auxílio - desemprego nos EUA sobem 12 mil , para 193 mil",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -90,7 +106,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-lfeua7c",
+      "id": "gdelt-eqbkod8",
       "title": "Brasil emite 4 , 5 bi de iuanes em títulos no mercado da China",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -106,7 +122,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-totu99a",
+      "id": "gdelt-1bkulta",
       "title": "Servidor do STF é alvo de operação da PF que apura venda de decisões judiciais",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -122,7 +138,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-smaib2j",
+      "id": "gdelt-4cl6l7k",
       "title": "O recado de Nikolas Ferreira a Eduardo Bolsonaro em meio a crise no PL",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -138,7 +154,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-l1fuhcw",
+      "id": "gdelt-9m7w56p",
       "title": "A previsão de Putin sobre o fim da guerra na Ucrânia",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -154,7 +170,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-cl7i9ur",
+      "id": "gdelt-x9k9ur4",
       "title": "Câmara aprova projeto que tributa bancos e big techs e cobra IR de LCI e LCA",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -170,7 +186,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-apa7a2g",
+      "id": "gdelt-1uj7dsv",
       "title": "Coreia do Norte lança mísseis balísticos de curto alcance pelo 2º dia consecutivo",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -186,7 +202,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-i93ptls",
+      "id": "gdelt-na8j4m0",
       "title": "Alemanha : AfD participa pela primeira vez de reunião de governadores após vitória",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -202,7 +218,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-vtdn2j4",
+      "id": "gdelt-6hn9mru",
       "title": "Pacote fiscal : o que muda para big techs , bancos , LCI e LCA após aval da Câmara",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -218,7 +234,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-be5aka5",
+      "id": "gdelt-9dz4dw6",
       "title": "Mega da Virada : como apostar em bolão ?",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -234,7 +250,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-9iaibq9",
+      "id": "gdelt-dqgbrm8",
       "title": "Bradesco , BB e Santander podem  ganhar capital  mesmo com imposto maior ; entenda",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -250,7 +266,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-ii4jlx7",
+      "id": "gdelt-mbl164k",
       "title": "Dólar supera R$ 5 , 70 com pacote fiscal , decisões de juros e inflao dos EUA no radar",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -266,7 +282,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-520u8vu",
+      "id": "gdelt-j5sddjd",
       "title": "Taxas dos DIs têm quedas leves com decisões sobre juros e pacote fiscal no foco",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -282,7 +298,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-ldmmtyk",
+      "id": "gdelt-o5znfqq",
       "title": "Renda Fixa Hoje : confira as taxas de CDBs , LCIs e LCAs na XP nesta quinta - feira ( 10 )",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -298,7 +314,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-fghoem8",
+      "id": "gdelt-suls57v",
       "title": "Israel vota nesta quinta - feira governo que pode tirar Netanyahu do poder",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -314,7 +330,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-tz4xfi4",
+      "id": "gdelt-7bm1slu",
       "title": "Prefixados do Tesouro sobem após Copom e Fed , enquanto IPCA+ recuam",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -330,7 +346,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-gaqo0ik",
+      "id": "gdelt-51s02wp",
       "title": "Governo antecipa 1 , 8 GW em contratos de termelétricas para 2027 diante do El Niño",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -346,7 +362,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-8idsyx2",
+      "id": "gdelt-mzjgs3y",
       "title": "JPMorgan vê Ibovespa a 200 mil pontos em 2027 e coloca BB como ao  para evitar",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -362,7 +378,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-58w46wq",
+      "id": "gdelt-n8wer0j",
       "title": "Brasileiros viajaram mais em 2025 ; gasto com turismo bateu recorde",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -378,7 +394,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-58vkj86",
+      "id": "gdelt-08fxjoe",
       "title": "Quanto da tecnologia que sua empresa paga , ela realmente utiliza ?",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -394,7 +410,7 @@
       "lastChecked": 1797419873642
     },
     {
-      "id": "gdelt-9o09cg2",
+      "id": "gdelt-8548dpt",
       "title": "Putin diz que Trump lhe pediu para não confiscar ativos da Coca - Cola na Rússia",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
