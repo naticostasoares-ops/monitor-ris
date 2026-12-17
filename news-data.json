@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T19:43:15.760Z",
-  "periodUsed": "7d",
-  "count": 3,
+  "updatedAt": "2026-12-17T23:11:08.935Z",
+  "periodUsed": "24h",
+  "count": 1,
   "linkVerificationStats": {
     "checkedThisRun": 0,
     "active": 0,
@@ -10,7 +10,7 @@
   },
   "articles": [
     {
-      "id": "gdelt-wxn2w1g",
+      "id": "gdelt-9ty33xo",
       "title": "Trump está prestes a promover uma mudança de regime em Cuba ?",
       "sourceName": "DW Brasil",
       "sourceUrl": "https://www.dw.com/pt-br/",
@@ -24,38 +24,6 @@
       "rawContent": "Trump está prestes a promover uma mudança de regime em Cuba ?",
       "linkStatus": "active",
       "lastChecked": 1797519517625
-    },
-    {
-      "id": "gdelt-pv8rkjw",
-      "title": "Em vitória de Milei , Argentina aprova suspensão de eleições primárias",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/16/congresso-da-argentina-aprova-suspensao-das-eleicoes-primarias-em-vitoria-para-milei.ghtml",
-      "publishedAtStr": "2026-12-16T21:15:00Z",
-      "publishedAtTs": 1797455700000,
-      "rawContent": "Em vitória de Milei , Argentina aprova suspensão de eleições primárias",
-      "linkStatus": "active",
-      "lastChecked": 1797471429657
-    },
-    {
-      "id": "gdelt-htoylwy",
-      "title": "Israel aprova expansão de assentamentos na Cisjordânia , considerados ilegais pela comunidade internacional",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/16/israel-aprova-expansao-de-assentamentos-na-cisjordania-considerados-ilegais-pela-comunidade-internacional.ghtml",
-      "publishedAtStr": "2026-12-16T21:15:00Z",
-      "publishedAtTs": 1797455700000,
-      "rawContent": "Israel aprova expansão de assentamentos na Cisjordânia , considerados ilegais pela comunidade internacional",
-      "linkStatus": "active",
-      "lastChecked": 1797471429657
     }
   ]
 }
