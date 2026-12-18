@@ -1,29 +1,12 @@
 {
-  "updatedAt": "2026-12-18T02:24:19.871Z",
+  "updatedAt": "2026-12-18T08:53:25.785Z",
   "periodUsed": "24h",
-  "count": 1,
+  "count": 0,
   "linkVerificationStats": {
     "checkedThisRun": 0,
     "active": 0,
     "broken": 0,
     "unknown": 0
   },
-  "articles": [
-    {
-      "id": "gdelt-sbb6b1f",
-      "title": "Trump está prestes a promover uma mudança de regime em Cuba ?",
-      "sourceName": "DW Brasil",
-      "sourceUrl": "https://www.dw.com/pt-br/",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
-      "country": "Alemanha",
-      "paywall": false,
-      "originalUrl": "https://www.dw.com/pt-br/trump-est%C3%A1-prestes-a-promover-uma-mudan%C3%A7a-de-regime-em-cuba/a-80239524",
-      "publishedAtStr": "2026-12-17T10:00:00Z",
-      "publishedAtTs": 1797501600000,
-      "rawContent": "Trump está prestes a promover uma mudança de regime em Cuba ?",
-      "linkStatus": "active",
-      "lastChecked": 1797519517625
-    }
-  ]
+  "articles": []
 }
