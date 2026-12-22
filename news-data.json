@@ -1,12 +1,77 @@
 {
-  "updatedAt": "2026-12-21T18:58:35.824Z",
+  "updatedAt": "2026-12-22T01:07:56.958Z",
   "periodUsed": "24h",
-  "count": 0,
+  "count": 4,
   "linkVerificationStats": {
-    "checkedThisRun": 0,
-    "active": 0,
+    "checkedThisRun": 4,
+    "active": 4,
     "broken": 0,
     "unknown": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "gdelt-v7n5f5n",
+      "title": "SpaceX Starship : foguete decola e propulsor é recuperado em teste",
+      "sourceName": "G1 Mundo",
+      "sourceUrl": "https://g1.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/spacex-lanca-starship-e-consegue-recuperar-propulsor-de-foguete-em-teste.ghtml",
+      "publishedAtStr": "2026-12-21T23:15:00Z",
+      "publishedAtTs": 1797894900000,
+      "rawContent": "SpaceX Starship : foguete decola e propulsor é recuperado em teste",
+      "linkStatus": "active",
+      "lastChecked": 1797901673758
+    },
+    {
+      "id": "gdelt-o90799g",
+      "title": "Congresso dos EUA aprova restrições à exportação de chips",
+      "sourceName": "G1 Mundo",
+      "sourceUrl": "https://g1.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
+      "publishedAtStr": "2026-12-21T23:15:00Z",
+      "publishedAtTs": 1797894900000,
+      "rawContent": "Congresso dos EUA aprova restrições à exportação de chips",
+      "linkStatus": "active",
+      "lastChecked": 1797901673758
+    },
+    {
+      "id": "gdelt-h4zkh45",
+      "title": "Presidente do México pede que não haja interveno militar em Cuba",
+      "sourceName": "Estadão Internacional",
+      "sourceUrl": "https://www.estadao.com.br/internacional/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.estadao.com.br/internacional/presidente-do-mexico-pede-que-nao-haja-intervencao-militar-em-cuba/",
+      "publishedAtStr": "2026-12-21T23:15:00Z",
+      "publishedAtTs": 1797894900000,
+      "rawContent": "Presidente do México pede que não haja interveno militar em Cuba",
+      "linkStatus": "active",
+      "lastChecked": 1797901673758
+    },
+    {
+      "id": "gdelt-a8emfkv",
+      "title": "Governo Trump propõe auxílio para que um dos pais fique em casa cuidando dos filhos",
+      "sourceName": "Estadão Internacional",
+      "sourceUrl": "https://www.estadao.com.br/internacional/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.estadao.com.br/internacional/governo-trump-propoe-pagamento-para-que-pais-fiquem-em-casa-cuidando-dos-filhos/",
+      "publishedAtStr": "2026-12-21T23:15:00Z",
+      "publishedAtTs": 1797894900000,
+      "rawContent": "Governo Trump propõe auxílio para que um dos pais fique em casa cuidando dos filhos",
+      "linkStatus": "active",
+      "lastChecked": 1797901673758
+    }
+  ]
 }
