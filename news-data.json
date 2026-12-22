@@ -1,48 +1,16 @@
 {
-  "updatedAt": "2026-12-22T01:07:56.958Z",
+  "updatedAt": "2026-12-22T07:38:37.845Z",
   "periodUsed": "24h",
-  "count": 4,
+  "count": 2,
   "linkVerificationStats": {
-    "checkedThisRun": 4,
-    "active": 4,
+    "checkedThisRun": 0,
+    "active": 0,
     "broken": 0,
     "unknown": 0
   },
   "articles": [
     {
-      "id": "gdelt-v7n5f5n",
-      "title": "SpaceX Starship : foguete decola e propulsor é recuperado em teste",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/spacex-lanca-starship-e-consegue-recuperar-propulsor-de-foguete-em-teste.ghtml",
-      "publishedAtStr": "2026-12-21T23:15:00Z",
-      "publishedAtTs": 1797894900000,
-      "rawContent": "SpaceX Starship : foguete decola e propulsor é recuperado em teste",
-      "linkStatus": "active",
-      "lastChecked": 1797901673758
-    },
-    {
-      "id": "gdelt-o90799g",
-      "title": "Congresso dos EUA aprova restrições à exportação de chips",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml",
-      "publishedAtStr": "2026-12-21T23:15:00Z",
-      "publishedAtTs": 1797894900000,
-      "rawContent": "Congresso dos EUA aprova restrições à exportação de chips",
-      "linkStatus": "active",
-      "lastChecked": 1797901673758
-    },
-    {
-      "id": "gdelt-h4zkh45",
+      "id": "gdelt-dq6d8s8",
       "title": "Presidente do México pede que não haja interveno militar em Cuba",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -58,7 +26,7 @@
       "lastChecked": 1797901673758
     },
     {
-      "id": "gdelt-a8emfkv",
+      "id": "gdelt-blcnb8m",
       "title": "Governo Trump propõe auxílio para que um dos pais fique em casa cuidando dos filhos",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
