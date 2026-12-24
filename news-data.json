@@ -1,12 +1,45 @@
 {
-  "updatedAt": "2026-12-24T01:11:55.567Z",
+  "updatedAt": "2026-12-24T07:09:17.576Z",
   "periodUsed": "24h",
-  "count": 0,
+  "count": 2,
   "linkVerificationStats": {
-    "checkedThisRun": 0,
-    "active": 0,
+    "checkedThisRun": 2,
+    "active": 2,
     "broken": 0,
     "unknown": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "gdelt-fcuosqs",
+      "title": "Cessar - fogo Ucrânia e Rússia : Trump celebra início da trégua",
+      "sourceName": "G1 Mundo",
+      "sourceUrl": "https://g1.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/23/cessar-fogo-ucrania-russia-comeca-trump.ghtml",
+      "publishedAtStr": "2026-12-24T01:15:00Z",
+      "publishedAtTs": 1798074900000,
+      "rawContent": "Cessar - fogo Ucrânia e Rússia : Trump celebra início da trégua",
+      "linkStatus": "active",
+      "lastChecked": 1798096153616
+    },
+    {
+      "id": "gdelt-97x20eg",
+      "title": "Finlândia afirma que artefato não tripulado derrubado em seu território cruzou a fronteira com a Rússia",
+      "sourceName": "O Globo Mundo",
+      "sourceUrl": "https://oglobo.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/23/finlandia-afirma-que-artefato-nao-tripulado-derrubado-em-seu-territorio-cruzou-a-fronteira-com-a-russia.ghtml",
+      "publishedAtStr": "2026-12-23T21:15:00Z",
+      "publishedAtTs": 1798060500000,
+      "rawContent": "Finlândia afirma que artefato não tripulado derrubado em seu território cruzou a fronteira com a Rússia",
+      "linkStatus": "active",
+      "lastChecked": 1798096153616
+    }
+  ]
 }
