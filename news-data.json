@@ -1,12 +1,29 @@
 {
-  "updatedAt": "2026-12-25T20:28:53.435Z",
+  "updatedAt": "2026-12-26T00:06:44.075Z",
   "periodUsed": "24h",
-  "count": 0,
+  "count": 1,
   "linkVerificationStats": {
-    "checkedThisRun": 0,
-    "active": 0,
+    "checkedThisRun": 1,
+    "active": 1,
     "broken": 0,
     "unknown": 0
   },
-  "articles": []
+  "articles": [
+    {
+      "id": "gdelt-ww77efp",
+      "title": "Ultradireita no poder na Alemanha : sociedade civil resiste",
+      "sourceName": "DW Brasil",
+      "sourceUrl": "https://www.dw.com/pt-br/",
+      "sourceType": "Imprensa Internacional / Pública",
+      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
+      "country": "Alemanha",
+      "paywall": false,
+      "originalUrl": "https://www.dw.com/pt-br/ultradireita-no-poder-na-alemanha-sociedade-civil-se-mobiliza/a-80295126",
+      "publishedAtStr": "2026-12-25T12:00:00Z",
+      "publishedAtTs": 1798200000000,
+      "rawContent": "Ultradireita no poder na Alemanha : sociedade civil resiste",
+      "linkStatus": "active",
+      "lastChecked": 1798243603176
+    }
+  ]
 }
