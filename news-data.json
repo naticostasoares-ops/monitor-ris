@@ -1,32 +1,48 @@
 {
-  "updatedAt": "2026-12-28T02:46:31.111Z",
+  "updatedAt": "2026-12-28T10:30:19.594Z",
   "periodUsed": "24h",
-  "count": 39,
+  "count": 21,
   "linkVerificationStats": {
-    "checkedThisRun": 9,
-    "active": 9,
+    "checkedThisRun": 2,
+    "active": 2,
     "broken": 0,
     "unknown": 0
   },
   "articles": [
     {
-      "id": "gdelt-051qrr2",
-      "title": "Está mais difícil conseguir asilo ou cidadania na Europa",
-      "sourceName": "DW Brasil",
-      "sourceUrl": "https://www.dw.com/pt-br/",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
-      "country": "Alemanha",
-      "paywall": false,
-      "originalUrl": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-uni%C3%A3o-europeia-est%C3%A1-mais-dif%C3%ADcil/a-80302318",
-      "publishedAtStr": "2026-12-28T01:00:00Z",
-      "publishedAtTs": 1798419600000,
-      "rawContent": "Está mais difícil conseguir asilo ou cidadania na Europa",
+      "id": "gdelt-3gb5bzw",
+      "title": "Trump diz que Fed é o  maior  inimigo dos EUA , à frente de China e Rússia",
+      "sourceName": "Estadão Internacional",
+      "sourceUrl": "https://www.estadao.com.br/internacional/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.estadao.com.br/internacional/trump-fed-e-o-inimigo-eua-npr/",
+      "publishedAtStr": "2026-12-28T07:30:00Z",
+      "publishedAtTs": 1798443000000,
+      "rawContent": "Trump diz que Fed é o  maior  inimigo dos EUA , à frente de China e Rússia",
       "linkStatus": "active",
-      "lastChecked": 1798425983641
+      "lastChecked": 1798453818566
     },
     {
-      "id": "gdelt-20do7cn",
+      "id": "gdelt-fy3khvw",
+      "title": "Tiroteio em templo sikh na Califórnia deixa seis pessoas hospitalizadas ; suspeito é preso",
+      "sourceName": "Estadão Internacional",
+      "sourceUrl": "https://www.estadao.com.br/internacional/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.estadao.com.br/internacional/tiroteio-templo-california-npr/",
+      "publishedAtStr": "2026-12-28T07:30:00Z",
+      "publishedAtTs": 1798443000000,
+      "rawContent": "Tiroteio em templo sikh na Califórnia deixa seis pessoas hospitalizadas ; suspeito é preso",
+      "linkStatus": "active",
+      "lastChecked": 1798453818566
+    },
+    {
+      "id": "gdelt-bvyc001",
       "title": "Professor de química declara vitória na eleio presidencial da Sérvia",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -42,55 +58,7 @@
       "lastChecked": 1798425983641
     },
     {
-      "id": "gdelt-lk4ttqo",
-      "title": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/cuba-nega-ameaca-militar-aos-eua-e-reivindica-direito-de-defesa.ghtml",
-      "publishedAtStr": "2026-12-28T00:30:00Z",
-      "publishedAtTs": 1798417800000,
-      "rawContent": "Cuba nega ameaça militar aos EUA e reivindica direito de defesa",
-      "linkStatus": "active",
-      "lastChecked": 1798425983641
-    },
-    {
-      "id": "gdelt-whsz1ag",
-      "title": "Milei defende libertação de Cuba sob ameaça de ataque dos EUA",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/milei-diz-que-apoiar-a-libertacao-de-cuba-e-uma-obrigacao-moral.ghtml",
-      "publishedAtStr": "2026-12-28T00:30:00Z",
-      "publishedAtTs": 1798417800000,
-      "rawContent": "Milei defende libertação de Cuba sob ameaça de ataque dos EUA",
-      "linkStatus": "active",
-      "lastChecked": 1798425983641
-    },
-    {
-      "id": "gdelt-qv2ac2i",
-      "title": "Professor Radomir Saicic declara vitória em eleio presidencial na Sérvia",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/professor-radomir-saicic-declara-vitoria-em-eleicao-presidencial-na-servia.ghtml",
-      "publishedAtStr": "2026-12-28T00:30:00Z",
-      "publishedAtTs": 1798417800000,
-      "rawContent": "Professor Radomir Saicic declara vitória em eleio presidencial na Sérvia",
-      "linkStatus": "active",
-      "lastChecked": 1798425983641
-    },
-    {
-      "id": "gdelt-8be220i",
+      "id": "gdelt-3i7xqx1",
       "title": "Trump diz que não assinará lei que restringe exportações de chips , mas permitirá que ela vigore",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -106,55 +74,7 @@
       "lastChecked": 1798425983641
     },
     {
-      "id": "gdelt-isb6cse",
-      "title": "Político francês acusa EUA de preparar invasão violenta de Cuba",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/lider-da-esquerda-francesa-denuncia-preparacao-de-invasao-violenta-de-cuba-pelos-eua.ghtml",
-      "publishedAtStr": "2026-12-27T23:00:00Z",
-      "publishedAtTs": 1798412400000,
-      "rawContent": "Político francês acusa EUA de preparar invasão violenta de Cuba",
-      "linkStatus": "active",
-      "lastChecked": 1798425983641
-    },
-    {
-      "id": "gdelt-xhx9web",
-      "title": "Trump recua e diz que não assinará lei que restringe chips à China",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
-      "publishedAtStr": "2026-12-27T23:00:00Z",
-      "publishedAtTs": 1798412400000,
-      "rawContent": "Trump recua e diz que não assinará lei que restringe chips à China",
-      "linkStatus": "active",
-      "lastChecked": 1798425983641
-    },
-    {
-      "id": "gdelt-g6oy5p3",
-      "title": "Houthis reportam 18 mortos em ataque saudita em Taiz ; governo nega",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/ataque-taiz.ghtml",
-      "publishedAtStr": "2026-12-27T23:00:00Z",
-      "publishedAtTs": 1798412400000,
-      "rawContent": "Houthis reportam 18 mortos em ataque saudita em Taiz ; governo nega",
-      "linkStatus": "active",
-      "lastChecked": 1798425983641
-    },
-    {
-      "id": "gdelt-j2i90yd",
+      "id": "gdelt-pirol2j",
       "title": "Emprego novo em 2027 é plano de 57 %, e parte quer outra carreira",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -170,7 +90,7 @@
       "lastChecked": 1798412691553
     },
     {
-      "id": "gdelt-u7kdt56",
+      "id": "gdelt-xo47mz2",
       "title": "Sarney segue internado na UTI e apresenta melhora clínica , diz boletim médico",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -186,103 +106,7 @@
       "lastChecked": 1798412691553
     },
     {
-      "id": "gdelt-v3e93pe",
-      "title": "Rússia devolve atleta brasileira que estava em colônia penal",
-      "sourceName": "DW Brasil",
-      "sourceUrl": "https://www.dw.com/pt-br/",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
-      "country": "Alemanha",
-      "paywall": false,
-      "originalUrl": "https://www.dw.com/pt-br/r%C3%BAssia-liberta-atleta-brasileira-que-relatou-abusos-em-col%C3%B4nia-penal/a-80301967",
-      "publishedAtStr": "2026-12-27T21:15:00Z",
-      "publishedAtTs": 1798406100000,
-      "rawContent": "Rússia devolve atleta brasileira que estava em colônia penal",
-      "linkStatus": "active",
-      "lastChecked": 1798412691553
-    },
-    {
-      "id": "gdelt-s36sysb",
-      "title": "Brasil extradita russo apontado como espião e consegue libertao de atleta Letícia Villar e outros cinco presos na Rússia",
-      "sourceName": "O Globo Mundo",
-      "sourceUrl": "https://oglobo.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/27/leticia-villar-e-liberada-para-voltar-ao-brasil.ghtml",
-      "publishedAtStr": "2026-12-27T20:30:00Z",
-      "publishedAtTs": 1798403400000,
-      "rawContent": "Brasil extradita russo apontado como espião e consegue libertao de atleta Letícia Villar e outros cinco presos na Rússia",
-      "linkStatus": "active",
-      "lastChecked": 1798412691553
-    },
-    {
-      "id": "gdelt-xsfj2q9",
-      "title": "Quem é Serguei Tcherkasov , russo apontado como espião que foi extraditado após acordo por atleta brasileira",
-      "sourceName": "O Globo Mundo",
-      "sourceUrl": "https://oglobo.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/27/quem-e-serguei-tcherkasov-russo-apontado-como-espiao-que-foi-extraditado-em-negociacao-por-atleta-brasileira.ghtml",
-      "publishedAtStr": "2026-12-27T20:30:00Z",
-      "publishedAtTs": 1798403400000,
-      "rawContent": "Quem é Serguei Tcherkasov , russo apontado como espião que foi extraditado após acordo por atleta brasileira",
-      "linkStatus": "active",
-      "lastChecked": 1798412691553
-    },
-    {
-      "id": "gdelt-lfdivn5",
-      "title": "Por que Letícia Villar foi presa na Rússia ? Entenda o caso da campeã de futebol de areia",
-      "sourceName": "O Globo Mundo",
-      "sourceUrl": "https://oglobo.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/27/por-que-leticia-villar-foi-presa-na-russia-entenda-o-caso-da-campea-de-futebol-de-areia.ghtml",
-      "publishedAtStr": "2026-12-27T20:30:00Z",
-      "publishedAtTs": 1798403400000,
-      "rawContent": "Por que Letícia Villar foi presa na Rússia ? Entenda o caso da campeã de futebol de areia",
-      "linkStatus": "active",
-      "lastChecked": 1798412691553
-    },
-    {
-      "id": "gdelt-wriyncd",
-      "title": "O pesadelo de viajar pela Alemanha na época de Goethe",
-      "sourceName": "DW Brasil",
-      "sourceUrl": "https://www.dw.com/pt-br/",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
-      "country": "Alemanha",
-      "paywall": false,
-      "originalUrl": "https://www.dw.com/pt-br/antes-de-ser-um-pa%C3%ADs-s%C3%B3-alemanha-j%C3%A1-teve-mais-de-40-fronteiras/a-80301723",
-      "publishedAtStr": "2026-12-27T20:00:00Z",
-      "publishedAtTs": 1798401600000,
-      "rawContent": "O pesadelo de viajar pela Alemanha na época de Goethe",
-      "linkStatus": "active",
-      "lastChecked": 1798412691553
-    },
-    {
-      "id": "gdelt-zhb76wu",
-      "title": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África ( e o que eles não contam )",
-      "sourceName": "BBC News Brasil",
-      "sourceUrl": "https://www.bbc.com/portuguese",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública do Reino Unido; jornalismo global independente",
-      "country": "Reino Unido",
-      "paywall": false,
-      "originalUrl": "https://www.bbc.com/portuguese/articles/c6m2llwxy0rdo",
-      "publishedAtStr": "2026-12-27T19:15:00Z",
-      "publishedAtTs": 1798398900000,
-      "rawContent": "Por que influenciadores recomendam viajar para um dos países mais pobres e perigosos da África ( e o que eles não contam )",
-      "linkStatus": "active",
-      "lastChecked": 1798412691553
-    },
-    {
-      "id": "gdelt-v8u6bir",
+      "id": "gdelt-nlonemv",
       "title": "Médica condenada pela morte de Maradona diz que decisão foi  totalmente injusta",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -298,39 +122,7 @@
       "lastChecked": 1798412691553
     },
     {
-      "id": "gdelt-kayd5sh",
-      "title": "Psiquiatra condenada pela morte de Maradona classifica decisão como  totalmente injusta",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/psiquiatra-condenada-pela-morte-de-maradona-classifica-decisao-como-totalmente-injusta.ghtml",
-      "publishedAtStr": "2026-12-27T18:30:00Z",
-      "publishedAtTs": 1798396200000,
-      "rawContent": "Psiquiatra condenada pela morte de Maradona classifica decisão como  totalmente injusta",
-      "linkStatus": "active",
-      "lastChecked": 1798398507627
-    },
-    {
-      "id": "gdelt-fe15n8n",
-      "title": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador ; país sofre com chuvas extremas",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/naufragio-deixa-6-mortos-e-3-desaparecidos-no-equador-pais-sofre-com-chuvas-extremas.ghtml",
-      "publishedAtStr": "2026-12-27T17:45:00Z",
-      "publishedAtTs": 1798393500000,
-      "rawContent": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador ; país sofre com chuvas extremas",
-      "linkStatus": "active",
-      "lastChecked": 1798398507627
-    },
-    {
-      "id": "gdelt-rgi2vpl",
+      "id": "gdelt-rn05ja1",
       "title": "Inmet faz novos alertas de calor intenso em 10 estados e no DF",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -346,7 +138,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-pq38tqx",
+      "id": "gdelt-yzzlhe2",
       "title": "Protesto convocado por Netanyahu termina com 100 detidos e 31 policiais feridos em Israel",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -362,7 +154,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-99z50u3",
+      "id": "gdelt-fqs4585",
       "title": "Cheesecake de kiwi no pote : aprenda a preparar essa receita fácil e saudável para a sobremesa",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -378,7 +170,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-8a67eoo",
+      "id": "gdelt-642d0u9",
       "title": "EBC terá que explicar transmissão de show de Roger Waters na posse de Lula",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -394,7 +186,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-npyo0zf",
+      "id": "gdelt-14urs0u",
       "title": "A troca de indiretas entre Carlos Bolsonaro e Silas Malafaia",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -410,7 +202,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-utvmsqz",
+      "id": "gdelt-v8y966a",
       "title": "Fachin diz que STF decidirá até março sobre investigação de ministros no caso Master",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -426,7 +218,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-qg7a0tx",
+      "id": "gdelt-nlfmj40",
       "title": "Dados errados podem levar sua IA a decidir mal ; veja 3 sinais",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -442,7 +234,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-fi45mbw",
+      "id": "gdelt-9b1o6yy",
       "title": "PF prende advogado que incitava atentado contra Lula nas redes sociais",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -458,7 +250,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-mdffdly",
+      "id": "gdelt-0yplika",
       "title": "Na véspera do Natal , Brasil registrou temperaturas mais altas que as do Saara",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -474,7 +266,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-erk1408",
+      "id": "gdelt-skrqame",
       "title": "Ele cobrava metade do preço dos rivais e fez deles seus fornecedores",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -490,7 +282,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-9gvgem8",
+      "id": "gdelt-uhngoo7",
       "title": "Justiça manda EBC esclarecer transmissão do show de Roger Waters na posse de Lula",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -506,7 +298,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-b82y4wv",
+      "id": "gdelt-75bhk1b",
       "title": "Ucrânia atinge fábrica russa com mísseis balísticos nacionais pela 1ª vez",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -522,7 +314,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-wfb72ok",
+      "id": "gdelt-p9meho1",
       "title": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -538,55 +330,7 @@
       "lastChecked": 1798398507627
     },
     {
-      "id": "gdelt-cwsnxpc",
-      "title": "Mais de 50 anos depois : americano de 75 anos é preso por assassinato de adolescente em 1970",
-      "sourceName": "O Globo Mundo",
-      "sourceUrl": "https://oglobo.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://oglobo.globo.com/mundo/epoca/noticia/2026/12/27/americano-de-75-anos-e-preso-por-assassinato-de-adolescente-em-1970.ghtml",
-      "publishedAtStr": "2026-12-27T15:30:00Z",
-      "publishedAtTs": 1798385400000,
-      "rawContent": "Mais de 50 anos depois : americano de 75 anos é preso por assassinato de adolescente em 1970",
-      "linkStatus": "active",
-      "lastChecked": 1798398507627
-    },
-    {
-      "id": "gdelt-uv0bs1z",
-      "title": "O que é estresse térmico , causado por temperaturas extremas",
-      "sourceName": "DW Brasil",
-      "sourceUrl": "https://www.dw.com/pt-br/",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
-      "country": "Alemanha",
-      "paywall": false,
-      "originalUrl": "https://www.dw.com/pt-br/o-que-%C3%A9-estresse-t%C3%A9rmico-causado-por-temperaturas-extremas/a-70322402",
-      "publishedAtStr": "2026-12-27T14:45:00Z",
-      "publishedAtTs": 1798382700000,
-      "rawContent": "O que é estresse térmico , causado por temperaturas extremas",
-      "linkStatus": "active",
-      "lastChecked": 1798398507627
-    },
-    {
-      "id": "gdelt-l8gqnpr",
-      "title": "Ataques russos matam 10 na Ucrânia ; países vizinhos relatam queda de drones",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-russos-matam-10-na-ucrania-paises-vizinhos-relatam-queda-de-drones.ghtml",
-      "publishedAtStr": "2026-12-27T14:45:00Z",
-      "publishedAtTs": 1798382700000,
-      "rawContent": "Ataques russos matam 10 na Ucrânia ; países vizinhos relatam queda de drones",
-      "linkStatus": "active",
-      "lastChecked": 1798398507627
-    },
-    {
-      "id": "gdelt-cu53wxw",
+      "id": "gdelt-69n4ri6",
       "title": "Israel intensifica ataques no Líbano e aumenta tensão com Hezbollah",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -600,38 +344,6 @@
       "rawContent": "Israel intensifica ataques no Líbano e aumenta tensão com Hezbollah",
       "linkStatus": "active",
       "lastChecked": 1798381265393
-    },
-    {
-      "id": "gdelt-3qrh1zb",
-      "title": "Profissionais que trocaram carreiras por conteúdo adulto",
-      "sourceName": "DW Brasil",
-      "sourceUrl": "https://www.dw.com/pt-br/",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
-      "country": "Alemanha",
-      "paywall": false,
-      "originalUrl": "https://www.dw.com/pt-br/profissionais-que-abandonaram-carreiras-para-produzir-conte%C3%BAdo-er%C3%B3tico/a-80156437",
-      "publishedAtStr": "2026-12-27T10:00:00Z",
-      "publishedAtTs": 1798365600000,
-      "rawContent": "Profissionais que trocaram carreiras por conteúdo adulto",
-      "linkStatus": "active",
-      "lastChecked": 1798398507627
-    },
-    {
-      "id": "gdelt-2f7dlbm",
-      "title": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
-      "sourceName": "O Globo Mundo",
-      "sourceUrl": "https://oglobo.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/26/presidente-de-cuba-diz-que-a-ilha-nao-se-rendera-diante-de-uma-agressao-dos-eua.ghtml",
-      "publishedAtStr": "2026-12-27T05:30:00Z",
-      "publishedAtTs": 1798349400000,
-      "rawContent": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
-      "linkStatus": "active",
-      "lastChecked": 1798398507627
     }
   ]
 }
