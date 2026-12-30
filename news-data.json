@@ -1,16 +1,144 @@
 {
-  "updatedAt": "2026-12-30T00:46:22.793Z",
-  "periodUsed": "24h",
-  "count": 19,
+  "updatedAt": "2026-12-30T07:30:45.872Z",
+  "periodUsed": "7d",
+  "count": 21,
   "linkVerificationStats": {
-    "checkedThisRun": 19,
-    "active": 19,
+    "checkedThisRun": 8,
+    "active": 8,
     "broken": 0,
     "unknown": 0
   },
   "articles": [
     {
-      "id": "gdelt-kmtcod4",
+      "id": "gdelt-7ql32g4",
+      "title": "Contas recém - criadas na Polymarket apostaram em ataque dos EUA a Cuba",
+      "sourceName": "G1 Mundo",
+      "sourceUrl": "https://g1.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-60-contas-recem-criadas-em-plataforma-apostaram-em-ataque-dos-eua-a-cuba-horas-antes-de-acao-militar-diz-empresa.ghtml",
+      "publishedAtStr": "2026-12-30T06:45:00Z",
+      "publishedAtTs": 1798613100000,
+      "rawContent": "Contas recém - criadas na Polymarket apostaram em ataque dos EUA a Cuba",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-i15hf9r",
+      "title": "Kim Jong Un critica ataque dos EUA contra Cuba , mas diz ter  bons sentimento em relação a Trump",
+      "sourceName": "G1 Mundo",
+      "sourceUrl": "https://g1.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-critica-ataque-dos-eua-contra-cuba-mas-diz-ter-bons-sentimentos-em-relacao-a-trump.ghtml",
+      "publishedAtStr": "2026-12-30T05:45:00Z",
+      "publishedAtTs": 1798609500000,
+      "rawContent": "Kim Jong Un critica ataque dos EUA contra Cuba , mas diz ter  bons sentimento em relação a Trump",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-qkji7os",
+      "title": "Democratas se armam para impedir Trump de  sentir de novo aquele gosto de sangue",
+      "sourceName": "O Globo Mundo",
+      "sourceUrl": "https://oglobo.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://oglobo.globo.com/mundo/eduardo-graca/post/2026/12/democratas-se-armam-para-impedir-trump-de-sentir-de-novo-aquele-gosto-de-sangue.ghtml",
+      "publishedAtStr": "2026-12-30T05:00:00Z",
+      "publishedAtTs": 1798606800000,
+      "rawContent": "Democratas se armam para impedir Trump de  sentir de novo aquele gosto de sangue",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-ovgs8kc",
+      "title": "Como dormir depois do que aconteceu ?: Moradores de Casablanca , em Havana , relatam rotina de medo um dia após ataque dos EUA",
+      "sourceName": "O Globo Mundo",
+      "sourceUrl": "https://oglobo.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/30/como-dormir-depois-do-que-aconteceu-moradores-de-casablanca-em-havana-relatam-rotina-de-medo-um-dia-apos-ataque-dos-eua.ghtml",
+      "publishedAtStr": "2026-12-30T05:00:00Z",
+      "publishedAtTs": 1798606800000,
+      "rawContent": "Como dormir depois do que aconteceu ?: Moradores de Casablanca , em Havana , relatam rotina de medo um dia após ataque dos EUA",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-h4zz6e8",
+      "title": "Lula telefona para presidente de Cuba e presta solidariedade",
+      "sourceName": "Agência Brasil",
+      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional",
+      "sourceType": "Agência Estatal",
+      "sourceEditorial": "Agência pública de notícias da EBC (Governo Federal)",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
+      "publishedAtStr": "2026-12-30T02:45:00Z",
+      "publishedAtTs": 1798598700000,
+      "rawContent": "Lula telefona para presidente de Cuba e presta solidariedade",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-wgmp22r",
+      "title": "Dois caças F - 16 colidem em aeroporto nos EUA e pegam fogo",
+      "sourceName": "G1 Mundo",
+      "sourceUrl": "https://g1.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/dois-cacas-f-16-colidem-em-aeroporto-nos-eua-e-pegam-fogo.ghtml",
+      "publishedAtStr": "2026-12-30T00:45:00Z",
+      "publishedAtTs": 1798591500000,
+      "rawContent": "Dois caças F - 16 colidem em aeroporto nos EUA e pegam fogo",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-na6b138",
+      "title": "Lula liga para presidente de Cuba , critica Conselho de Segurança da ONU e condena ataque dos EUA",
+      "sourceName": "O Globo Mundo",
+      "sourceUrl": "https://oglobo.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/29/lula-liga-para-presidente-de-cuba.ghtml",
+      "publishedAtStr": "2026-12-30T00:30:00Z",
+      "publishedAtTs": 1798590600000,
+      "rawContent": "Lula liga para presidente de Cuba , critica Conselho de Segurança da ONU e condena ataque dos EUA",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-keb7bsv",
+      "title": "Desmontada por Trump em 2025 , emissora Voz da América convoca jornalistas para cobrir ataques dos EUA a Cuba",
+      "sourceName": "O Globo Mundo",
+      "sourceUrl": "https://oglobo.globo.com/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal diário (Grupo Globo) - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://oglobo.globo.com/mundo/noticia/2026/12/29/desmontada-por-trump-em-2025-emissora-voz-da-america-convoca-jornalistas-para-cobrir-ataques-dos-eua-a-cuba.ghtml",
+      "publishedAtStr": "2026-12-30T00:30:00Z",
+      "publishedAtTs": 1798590600000,
+      "rawContent": "Desmontada por Trump em 2025 , emissora Voz da América convoca jornalistas para cobrir ataques dos EUA a Cuba",
+      "linkStatus": "active",
+      "lastChecked": 1798615836430
+    },
+    {
+      "id": "gdelt-38sg55t",
       "title": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar - a - Lago a partir de Cuba , diz agência",
       "sourceName": "G1 Mundo",
       "sourceUrl": "https://g1.globo.com/mundo/",
@@ -26,7 +154,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-68x66vn",
+      "id": "gdelt-g8eqn0y",
       "title": "ONU : Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
       "sourceName": "Agência Brasil",
       "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional",
@@ -42,7 +170,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-kc385hg",
+      "id": "gdelt-d41383e",
       "title": "Juristas dizem que ataque dos EUA a Cuba é ilegal",
       "sourceName": "DW Brasil",
       "sourceUrl": "https://www.dw.com/pt-br/",
@@ -58,7 +186,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-x0d9qmi",
+      "id": "gdelt-hkz3i37",
       "title": "Reunião na ONU sobre Cuba termina sem medidas concretas",
       "sourceName": "DW Brasil",
       "sourceUrl": "https://www.dw.com/pt-br/",
@@ -74,7 +202,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-m2fk0vh",
+      "id": "gdelt-wucaf3q",
       "title": "Ataque a igreja em Moçambique deixa ao menos 34 cristãos decapitados às vésperas do Natal",
       "sourceName": "O Globo Mundo",
       "sourceUrl": "https://oglobo.globo.com/mundo/",
@@ -90,7 +218,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-wvxnprx",
+      "id": "gdelt-fxlvmz6",
       "title": "Sem saída prática para a crise em Cuba , reunião no Conselho de Segurança é marcada por críticas aos EUA e defesa de Trump",
       "sourceName": "O Globo Mundo",
       "sourceUrl": "https://oglobo.globo.com/mundo/",
@@ -106,7 +234,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-aw3z7b3",
+      "id": "gdelt-xbbu6m5",
       "title": "Análise : Depois do ataque de Trump , Cuba não tem boas opções",
       "sourceName": "O Globo Mundo",
       "sourceUrl": "https://oglobo.globo.com/mundo/",
@@ -122,7 +250,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-teb5nj0",
+      "id": "gdelt-g3gezt4",
       "title": "Na ONU , potências globais questionam agressão dos EUA contra Cuba",
       "sourceName": "Agência Brasil",
       "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional",
@@ -138,7 +266,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-e7lblql",
+      "id": "gdelt-fwhh06r",
       "title": "Alemanha bate recorde de exportaes de armas em 2026",
       "sourceName": "DW Brasil",
       "sourceUrl": "https://www.dw.com/pt-br/",
@@ -154,7 +282,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-3lnduj5",
+      "id": "gdelt-jfeynv6",
       "title": "Como cidades globais se preparam para era de calor extremo",
       "sourceName": "DW Brasil",
       "sourceUrl": "https://www.dw.com/pt-br/",
@@ -170,7 +298,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-xxbtczr",
+      "id": "gdelt-qyvl0gm",
       "title": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
       "sourceName": "G1 Mundo",
       "sourceUrl": "https://g1.globo.com/mundo/",
@@ -186,7 +314,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-hgafpe7",
+      "id": "gdelt-04rczz4",
       "title": "Por que o Brasil quer construir um escudo antiaéreo ?",
       "sourceName": "DW Brasil",
       "sourceUrl": "https://www.dw.com/pt-br/",
@@ -202,7 +330,7 @@
       "lastChecked": 1798591568339
     },
     {
-      "id": "gdelt-eunehpj",
+      "id": "gdelt-6konvsu",
       "title": "Rei da Espanha indica líder da direita para formar novo governo",
       "sourceName": "G1 Mundo",
       "sourceUrl": "https://g1.globo.com/mundo/",
@@ -214,102 +342,6 @@
       "publishedAtStr": "2026-12-29T18:45:00Z",
       "publishedAtTs": 1798569900000,
       "rawContent": "Rei da Espanha indica líder da direita para formar novo governo",
-      "linkStatus": "active",
-      "lastChecked": 1798591568339
-    },
-    {
-      "id": "gdelt-358vje6",
-      "title": "Zuckerberg , Altman , Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
-      "publishedAtStr": "2026-12-29T18:00:00Z",
-      "publishedAtTs": 1798567200000,
-      "rawContent": "Zuckerberg , Altman , Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-      "linkStatus": "active",
-      "lastChecked": 1798591568339
-    },
-    {
-      "id": "gdelt-t6s4hsw",
-      "title": "Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências",
-      "sourceName": "Agência Brasil",
-      "sourceUrl": "https://agenciabrasil.ebc.com.br/internacional",
-      "sourceType": "Agência Estatal",
-      "sourceEditorial": "Agência pública de notícias da EBC (Governo Federal)",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/reino-unido-diz-nao-poder-apoiar-ataque-cuba-por-falta-de-evidencias",
-      "publishedAtStr": "2026-12-29T16:45:00Z",
-      "publishedAtTs": 1798562700000,
-      "rawContent": "Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências",
-      "linkStatus": "active",
-      "lastChecked": 1798591568339
-    },
-    {
-      "id": "gdelt-vwwcto4",
-      "title": "Ataque a Cuba : EUA defendem bombardeio em reunião da ONU",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/eua-defendem-ataque-a-cuba-durante-reuniao-na-onu.ghtml",
-      "publishedAtStr": "2026-12-29T16:30:00Z",
-      "publishedAtTs": 1798561800000,
-      "rawContent": "Ataque a Cuba : EUA defendem bombardeio em reunião da ONU",
-      "linkStatus": "active",
-      "lastChecked": 1798591568339
-    },
-    {
-      "id": "gdelt-wajka2f",
-      "title": "Ataque dos EUA a Cuba : Rússia e China criticam ao na ONU",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/na-onu-russia-critica-eua-por-ataque-a-cuba-premeditado-totalmente-nao-provocado-e-ilegal.ghtml",
-      "publishedAtStr": "2026-12-29T16:30:00Z",
-      "publishedAtTs": 1798561800000,
-      "rawContent": "Ataque dos EUA a Cuba : Rússia e China criticam ao na ONU",
-      "linkStatus": "active",
-      "lastChecked": 1798591568339
-    },
-    {
-      "id": "gdelt-760dds9",
-      "title": "Por que a economia de Cuba está em colapso",
-      "sourceName": "G1 Mundo",
-      "sourceUrl": "https://g1.globo.com/mundo/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal de notícias mainstream do Grupo Globo",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://g1.globo.com/mundo/noticia/2026/12/29/economia-cuba-crise.ghtml",
-      "publishedAtStr": "2026-12-29T16:30:00Z",
-      "publishedAtTs": 1798561800000,
-      "rawContent": "Por que a economia de Cuba está em colapso",
-      "linkStatus": "active",
-      "lastChecked": 1798591568339
-    },
-    {
-      "id": "gdelt-ufh43ks",
-      "title": "Por que a Presidência da França não é mais tão poderosa",
-      "sourceName": "DW Brasil",
-      "sourceUrl": "https://www.dw.com/pt-br/",
-      "sourceType": "Imprensa Internacional / Pública",
-      "sourceEditorial": "Emissora pública da Alemanha; foco em diplomacia e direitos humanos",
-      "country": "Alemanha",
-      "paywall": false,
-      "originalUrl": "https://www.dw.com/pt-br/por-que-a-presid%C3%AAncia-da-fran%C3%A7a-j%C3%A1-n%C3%A3o-tem-o-poder-de-outros-tempos/a-80314970",
-      "publishedAtStr": "2026-12-29T16:15:00Z",
-      "publishedAtTs": 1798560900000,
-      "rawContent": "Por que a Presidência da França não é mais tão poderosa",
       "linkStatus": "active",
       "lastChecked": 1798591568339
     }
