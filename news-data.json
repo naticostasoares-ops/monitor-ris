@@ -1,32 +1,336 @@
 {
-  "updatedAt": "2026-12-30T21:41:05.560Z",
+  "updatedAt": "2026-12-31T02:05:21.755Z",
   "periodUsed": "24h",
-  "count": 84,
+  "count": 83,
   "linkVerificationStats": {
-    "checkedThisRun": 40,
-    "active": 40,
+    "checkedThisRun": 34,
+    "active": 33,
     "broken": 0,
-    "unknown": 0
+    "unknown": 1
   },
   "articles": [
     {
-      "id": "gdelt-n6seoh9",
-      "title": "Aliados de Bolsonaro na trama golpista também têm penas mantidas",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
+      "id": "gdelt-yb6us5r",
+      "title": "Lula chama de mentira justificativa apresentada pelos EUA para atacar Cuba :  Tentar convencer quem ?",
+      "sourceName": "Estadão Internacional",
+      "sourceUrl": "https://www.estadao.com.br/internacional/",
       "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
       "country": "Brasil",
       "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/politica/aliados-de-bolsonaro-na-trama-golpista-tambem-tem-penas-mantidas/",
-      "publishedAtStr": "2026-12-30T21:15:00Z",
-      "publishedAtTs": 1798665300000,
-      "rawContent": "Aliados de Bolsonaro na trama golpista também têm penas mantidas",
+      "originalUrl": "https://www.estadao.com.br/internacional/lula-chama-de-mentira-justificativa-apresentada-pelos-eua-para-atacar-cuba-tentar-convencer-quem/",
+      "publishedAtStr": "2026-12-31T01:30:00Z",
+      "publishedAtTs": 1798680600000,
+      "rawContent": "Lula chama de mentira justificativa apresentada pelos EUA para atacar Cuba :  Tentar convencer quem ?",
       "linkStatus": "active",
-      "lastChecked": 1798666854999
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-s5tn19h",
+      "id": "gdelt-f6pkhe4",
+      "title": "Aes nos EUA caem conforme aumenta incerteza em torno da IA",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/mercados/acoes-nos-eua-caem-conforme-aumenta-incerteza-em-torno-da-ia/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Aes nos EUA caem conforme aumenta incerteza em torno da IA",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-vvr2lif",
+      "title": "Lei antidesmatamento da UE entra em vigor e afeta exportações do Brasil",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/economia/lei-antidesmatamento-da-ue-entra-em-vigor-e-afeta-exportacoes-do-brasil/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Lei antidesmatamento da UE entra em vigor e afeta exportações do Brasil",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-6faw8ar",
+      "title": "Ibovespa fecha em queda , mas tem alta de 4 , 3 % em 2026 com força da Petrobras",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/mercados/ibovespa-abertura-fechamento-30122026/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Ibovespa fecha em queda , mas tem alta de 4 , 3 % em 2026 com força da Petrobras",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-7tygc79",
+      "title": "Mercado vê 85 % de chance de nova alta de juros do Fed em janeiro",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/economia/mercado-ve-85-de-chance-de-nova-alta-de-juros-do-fed-em-janeiro/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Mercado vê 85 % de chance de nova alta de juros do Fed em janeiro",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-6mqe7d6",
+      "title": "Só 10 aes sobem em dezembro e 7 caem mais de 14 %: os destaques do mês no Ibovespa",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/mercados/so-10-acoes-sobem-em-dezembro-e-7-caem-mais-de-14-os-destaques-do-mes-no-ibovespa/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Só 10 aes sobem em dezembro e 7 caem mais de 14 %: os destaques do mês no Ibovespa",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-qwbs5us",
+      "title": "Lula anuncia os 41 ministros do novo governo ; veja a lista completa",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/politica/lula-anuncia-os-41-ministros-do-novo-governo-veja-a-lista-completa/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Lula anuncia os 41 ministros do novo governo ; veja a lista completa",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-gyyg8gj",
+      "title": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/mercados/petroleo-cai-pela-quinta-sessao-seguida-com-excesso-de-oferta-e-estoques-nos-eua/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-77xhc6f",
+      "title": "Moraes desrespeitou Congresso ao manter pena de Bolsonaro , diz Rogério Marinho",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/politica/moraes-desrespeitou-congresso-ao-manter-pena-de-bolsonaro-diz-rogerio-marinho/",
+      "publishedAtStr": "2026-12-31T00:15:00Z",
+      "publishedAtTs": 1798676100000,
+      "rawContent": "Moraes desrespeitou Congresso ao manter pena de Bolsonaro , diz Rogério Marinho",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-n0kcioe",
+      "title": "Chanceler de Cuba condena  guerra psicológica  para corroer a confiança no país",
+      "sourceName": "Estadão Internacional",
+      "sourceUrl": "https://www.estadao.com.br/internacional/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.estadao.com.br/internacional/chanceler-de-cuba-fala-em-guerra-psicologica-para-aumentar-a-sensacao-de-vulnerabilidade-npr/",
+      "publishedAtStr": "2026-12-30T23:15:00Z",
+      "publishedAtTs": 1798672500000,
+      "rawContent": "Chanceler de Cuba condena  guerra psicológica  para corroer a confiança no país",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-7sbg2vb",
+      "title": "Em 2027 , França vai às urnas em duelo populista entre direita e esquerda",
+      "sourceName": "Estadão Internacional",
+      "sourceUrl": "https://www.estadao.com.br/internacional/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.estadao.com.br/internacional/filipe-figueiredo/em-2027-franca-vai-as-urnas-em-duelo-populista-entre-direita-e-esquerda/",
+      "publishedAtStr": "2026-12-30T22:30:00Z",
+      "publishedAtTs": 1798669800000,
+      "rawContent": "Em 2027 , França vai às urnas em duelo populista entre direita e esquerda",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-3b8u095",
+      "title": "Israel bombardeia ônibus no Líbano e afirma que veículo levava armas para o Hezbollah",
+      "sourceName": "Veja Mundo",
+      "sourceUrl": "https://veja.abril.com.br/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://veja.abril.com.br/mundo/israel-bombardeia-onibus-no-libano-e-afirma-que-veiculo-levava-armas-para-o-hezbollah/",
+      "publishedAtStr": "2026-12-30T21:45:00Z",
+      "publishedAtTs": 1798667100000,
+      "rawContent": "Israel bombardeia ônibus no Líbano e afirma que veículo levava armas para o Hezbollah",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-4i4ednj",
+      "title": "Venezuela quita dívida com CAF e diz estar pronta para receber financiamento",
+      "sourceName": "Veja Mundo",
+      "sourceUrl": "https://veja.abril.com.br/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://veja.abril.com.br/mundo/venezuela-quita-divida-com-caf-e-diz-estar-pronta-para-receber-financiamento/",
+      "publishedAtStr": "2026-12-30T21:45:00Z",
+      "publishedAtTs": 1798667100000,
+      "rawContent": "Venezuela quita dívida com CAF e diz estar pronta para receber financiamento",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-00em1bn",
+      "title": "Vorcaro passa por biópsia em hospital de Brasília e segue sem previsão de alta",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/politica/vorcaro-passa-por-biopsia-em-hospital-de-brasilia-e-segue-sem-previsao-de-alta/",
+      "publishedAtStr": "2026-12-30T21:30:00Z",
+      "publishedAtTs": 1798666200000,
+      "rawContent": "Vorcaro passa por biópsia em hospital de Brasília e segue sem previsão de alta",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-sqaamoa",
+      "title": "Maioria do Fed considerou que novas altas de juros seriam apropriadas , diz ata",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/mercados/maioria-do-fed-considerou-que-novas-altas-de-juros-seriam-apropriadas-diz-ata/",
+      "publishedAtStr": "2026-12-30T21:30:00Z",
+      "publishedAtTs": 1798666200000,
+      "rawContent": "Maioria do Fed considerou que novas altas de juros seriam apropriadas , diz ata",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-6j39ey7",
+      "title": "Marinha abre inquérito sobre acidente de lancha que matou Diógenes em Búzios",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/brasil/marinha-abre-inquerito-sobre-acidente-de-lancha-que-matou-diogenes-em-buzios/",
+      "publishedAtStr": "2026-12-30T21:30:00Z",
+      "publishedAtTs": 1798666200000,
+      "rawContent": "Marinha abre inquérito sobre acidente de lancha que matou Diógenes em Búzios",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-4iivbfy",
+      "title": "Advogada chinesa seduzia diplomatas dos EUA a mando de Pequim , diz investigação",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/business/global/advogada-chinesa-seduzia-diplomatas-dos-eua-a-mando-de-pequim-diz-investigacao/",
+      "publishedAtStr": "2026-12-30T21:30:00Z",
+      "publishedAtTs": 1798666200000,
+      "rawContent": "Advogada chinesa seduzia diplomatas dos EUA a mando de Pequim , diz investigação",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-gb7z98n",
+      "title": "Moraes nega reduo da pena de Bolsonaro com base na Lei da Dosimetria",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/politica/moraes-nega-pedido-de-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos/",
+      "publishedAtStr": "2026-12-30T21:30:00Z",
+      "publishedAtTs": 1798666200000,
+      "rawContent": "Moraes nega reduo da pena de Bolsonaro com base na Lei da Dosimetria",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-mrpwzw2",
+      "title": "Chefe de IA da Microsoft prevê grande incidente com IA fora de controle em 2027",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/business/chefe-de-ia-da-microsoft-preve-grande-incidente-com-ia-fora-de-controle-em-2027/",
+      "publishedAtStr": "2026-12-30T21:30:00Z",
+      "publishedAtTs": 1798666200000,
+      "rawContent": "Chefe de IA da Microsoft prevê grande incidente com IA fora de controle em 2027",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-7huimhq",
+      "title": "Houthis dizem ter atacado usina , dois portos e um aeroporto na Arábia Saudita",
+      "sourceName": "InfoMoney",
+      "sourceUrl": "https://www.infomoney.com.br/",
+      "sourceType": "Imprensa Comercial Brasileira",
+      "sourceEditorial": "Portal especializado em mercados e economia global",
+      "country": "Brasil",
+      "paywall": false,
+      "originalUrl": "https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/",
+      "publishedAtStr": "2026-12-30T21:30:00Z",
+      "publishedAtTs": 1798666200000,
+      "rawContent": "Houthis dizem ter atacado usina , dois portos e um aeroporto na Arábia Saudita",
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
+    },
+    {
+      "id": "gdelt-eoua0pa",
       "title": "Após decisão de Moraes sobre Bolsonaro , Marinho cobra reação do Senado",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -42,7 +346,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-11z46ys",
+      "id": "gdelt-88vou7p",
       "title": "Hugo Motta participa de ao em apoio à Cuba organizada por intelectuais",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -58,7 +362,23 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-i5hcoaj",
+      "id": "gdelt-e4a9f0z",
+      "title": "Aliados de Bolsonaro na trama golpista também têm penas mantidas",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/politica/aliados-de-bolsonaro-na-trama-golpista-tambem-tem-penas-mantidas/",
+      "publishedAtStr": "2026-12-30T21:15:00Z",
+      "publishedAtTs": 1798665300000,
+      "rawContent": "Aliados de Bolsonaro na trama golpista também têm penas mantidas",
+      "linkStatus": "active",
+      "lastChecked": 1798666854999
+    },
+    {
+      "id": "gdelt-cg4og66",
       "title": "Filho de opositor cubano diz que ainda não tem  provas de vida  do pai após prisão",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -74,7 +394,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-xjss5ma",
+      "id": "gdelt-y1vlgme",
       "title": "As multas milionárias impostas contra gigantes de delivery da China",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -90,7 +410,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-lsp0lo0",
+      "id": "gdelt-k9cm5ow",
       "title": "Por que eles temem Cuba ?",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -106,7 +426,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-gp8ig3a",
+      "id": "gdelt-vvii1y7",
       "title": "Ex - diretor da PRF tem aposentadoria cassada pelo governo federal",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -122,7 +442,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-l9sovs9",
+      "id": "gdelt-38c5qdc",
       "title": "Moraes rejeita aplicação da Lei da Dosimetria e mantém pena de Bolsonaro em 27 anos e 3 meses",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -138,7 +458,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-nnxzroc",
+      "id": "gdelt-bde8jxf",
       "title": "Lula sanciona lei que cria alerta por celular para localizar desaparecidos",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -154,7 +474,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-nvznsgg",
+      "id": "gdelt-l8jbpia",
       "title": "Lei antidesmatamento da UE que afeta o Brasil entra em vigor",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -170,7 +490,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-snivyt6",
+      "id": "gdelt-nvkfqnp",
       "title": "Cielo adia de novo pagamento de R$ 3 , 4 bi em dividendos , agora para 2027",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -186,7 +506,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-jvy7pmv",
+      "id": "gdelt-qk5jjek",
       "title": "Soros reestrutura family office e coloca gestora sob comando de sua rede filantrópica",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -202,7 +522,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-xddxmw3",
+      "id": "gdelt-cpqmybt",
       "title": "Seguro - viagem do cartão é suficiente ? Veja o que conferir antes de embarcar",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -218,7 +538,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-nq6z5m8",
+      "id": "gdelt-0tsnxjd",
       "title": "SpaceX usou IA da Anthropic em segredo para treinar Grok , diz NYT",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -234,7 +554,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-ppss228",
+      "id": "gdelt-gtavm9u",
       "title": "Brasil segue com alerta vermelho para onda de calor , segundo o Inmet ; veja regiões",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -250,7 +570,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-gyrqnsl",
+      "id": "gdelt-agbz51g",
       "title": "9 hábitos simples que podem ajudar você a viver mais e melhor , segundo a ciência",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -266,7 +586,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-ufgu3d4",
+      "id": "gdelt-r82w0ar",
       "title": "Ministro da Justiça cassa aposentadoria de Silvinei , da PRF , que perde R$ 23 mil",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -282,7 +602,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-ng3qgea",
+      "id": "gdelt-7bhqpdd",
       "title": "Jim Carrey vende mansão no Havaí por R$ 170 milhões ; veja fotos",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -298,7 +618,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-ql5inft",
+      "id": "gdelt-o6bv24p",
       "title": "Ministério da Saúde aciona Força Nacional do SUS no Rio para conter impactos do calor",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -314,7 +634,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-wn0nqxh",
+      "id": "gdelt-x6wopyz",
       "title": "Brasil registra saída de US$ 4 , 8 bi em dezembro até o dia 24 , diz BC",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -330,7 +650,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-72lrn60",
+      "id": "gdelt-ks1ot24",
       "title": "Bancos belgas e holandeses continuam limitando serviços devido a ameaças cibernéticas",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -346,7 +666,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-l0j3i52",
+      "id": "gdelt-vyyf3ve",
       "title": "Dívida pública federal sobe 1 , 82 % em novembro e atinge R$ 9 , 67 trilhões",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -362,7 +682,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-idvy4n5",
+      "id": "gdelt-nlw19yc",
       "title": "Taxas do Tesouro ampliam queda no último pregão do ano após País fechar vagas formais",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -378,7 +698,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-gz5g82v",
+      "id": "gdelt-bkm0e2a",
       "title": "Cripto de rival do ChatGPT sobe mais de 2 . 000 % e é a mais rentável de 2026 ; conheça",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -394,7 +714,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-bwfszxc",
+      "id": "gdelt-e1v6r8i",
       "title": "Trump viola Constituio ao antecipar post na Truth Social a Wall Street , diz juiz",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -410,7 +730,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-355b8ii",
+      "id": "gdelt-d8bz5mi",
       "title": "China estabelece regras abrangentes para aplicar lei de contraespionagem",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -426,7 +746,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-u8zg47h",
+      "id": "gdelt-gmtkdfo",
       "title": "Marinho : cenário externo e tarifaço dos EUA afetaram emprego no Brasil",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -442,7 +762,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-nxill54",
+      "id": "gdelt-4ugsfhs",
       "title": "Dona do Snapchat acerta com estados americanos aes sobre saúde mental de jovens",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -458,7 +778,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-4dlvuu5",
+      "id": "gdelt-1ru0rz5",
       "title": "GPA fecha acordo e terá desconto de 75 , 9 % em dívida tributária de R$ 10 , 3 bi",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -474,7 +794,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-ptcigep",
+      "id": "gdelt-ubbs7vw",
       "title": "Cidade de SP proíbe lavar carro e encher piscina por risco de falta d  água",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -490,7 +810,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-agk279b",
+      "id": "gdelt-xodalfv",
       "title": "Putin liga para Trump e negociações sobre Ucrânia avançam para janeiro",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -506,7 +826,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-ns8y9ox",
+      "id": "gdelt-qgqzd4s",
       "title": "Congresso promulga trechos da Lei do Fust após derrubada de vetos de Lula",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -522,7 +842,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-8p96o1k",
+      "id": "gdelt-ze5hsox",
       "title": "Caged : Fechamento de vagas em novembro indica 2027 mais fraco para emprego formal",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -538,7 +858,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-eoo0kce",
+      "id": "gdelt-qrj9f6i",
       "title": "Bolsas europeias fecham em alta modesta com tecnologia e petróleo em queda",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -554,7 +874,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-qb1t476",
+      "id": "gdelt-w92gox3",
       "title": "Camilo Santana anuncia Fernanda Pacobahyba e Maurício Muniz para equipe da Casa Civil",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -570,71 +890,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-81kxvf6",
-      "title": "Calor leva a quase 10 mil atendimentos médicos no Rio em dez dias",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/sociedade/calor-leva-a-quase-10-mil-atendimentos-medicos-no-rio-em-dez-dias/",
-      "publishedAtStr": "2026-12-30T17:00:00Z",
-      "publishedAtTs": 1798650000000,
-      "rawContent": "Calor leva a quase 10 mil atendimentos médicos no Rio em dez dias",
-      "linkStatus": "active",
-      "lastChecked": 1798666854999
-    },
-    {
-      "id": "gdelt-vu11ght",
-      "title": "Pernil suíno assado : aprenda a deixar a carne macia e suculenta para o Ano - Novo",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/receitas/pernil-suino-assado-aprenda-a-deixar-a-carne-macia-e-suculenta-para-o-ano-novo/",
-      "publishedAtStr": "2026-12-30T17:00:00Z",
-      "publishedAtTs": 1798650000000,
-      "rawContent": "Pernil suíno assado : aprenda a deixar a carne macia e suculenta para o Ano - Novo",
-      "linkStatus": "active",
-      "lastChecked": 1798666854999
-    },
-    {
-      "id": "gdelt-imt5ezs",
-      "title": "Com IA , empresa do Recife eleva receita por funcionário em 48 %",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/do-micro-ao-macro/ia-empresa-recife-receita-funcionario/",
-      "publishedAtStr": "2026-12-30T17:00:00Z",
-      "publishedAtTs": 1798650000000,
-      "rawContent": "Com IA , empresa do Recife eleva receita por funcionário em 48 %",
-      "linkStatus": "active",
-      "lastChecked": 1798666854999
-    },
-    {
-      "id": "gdelt-uzul0j2",
-      "title": "Chefe de IA da Meta pede desculpas após chamar humanos de  estúpidos",
-      "sourceName": "Veja Mundo",
-      "sourceUrl": "https://veja.abril.com.br/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://veja.abril.com.br/mundo/chefe-de-ia-da-meta-pede-desculpas-apos-chamar-humanos-de-estupidos/",
-      "publishedAtStr": "2026-12-30T17:00:00Z",
-      "publishedAtTs": 1798650000000,
-      "rawContent": "Chefe de IA da Meta pede desculpas após chamar humanos de  estúpidos",
-      "linkStatus": "active",
-      "lastChecked": 1798666854999
-    },
-    {
-      "id": "gdelt-3kahkto",
+      "id": "gdelt-4615d00",
       "title": "Um ano para recomeçar e ser feliz",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -650,7 +906,7 @@
       "lastChecked": 1798666854999
     },
     {
-      "id": "gdelt-rzhtaa2",
+      "id": "gdelt-h5uh858",
       "title": "Irã acusa Israel de assassinar cientista perto de Teerã",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -662,11 +918,11 @@
       "publishedAtStr": "2026-12-30T17:00:00Z",
       "publishedAtTs": 1798650000000,
       "rawContent": "Irã acusa Israel de assassinar cientista perto de Teerã",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-rwjtsrx",
+      "id": "gdelt-tuhyrkt",
       "title": "Netanyahu se recusa a deixar residência oficial e obriga sucessor a morar em hotel",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -678,11 +934,11 @@
       "publishedAtStr": "2026-12-30T17:00:00Z",
       "publishedAtTs": 1798650000000,
       "rawContent": "Netanyahu se recusa a deixar residência oficial e obriga sucessor a morar em hotel",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-55h5y2c",
+      "id": "gdelt-wsp1wua",
       "title": "Presidente de Cuba diz que drones  jamai representaram ameaça aos EUA",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -694,11 +950,11 @@
       "publishedAtStr": "2026-12-30T17:00:00Z",
       "publishedAtTs": 1798650000000,
       "rawContent": "Presidente de Cuba diz que drones  jamai representaram ameaça aos EUA",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-joq61qq",
+      "id": "gdelt-wjzuws7",
       "title": "Bráulio Borges não integrará mais equipe de Trabuco e Vilma Pinto é cotada , diz fonte",
       "sourceName": "Valor Econômico",
       "sourceUrl": "https://valor.globo.com/",
@@ -710,11 +966,11 @@
       "publishedAtStr": "2026-12-30T17:00:00Z",
       "publishedAtTs": 1798650000000,
       "rawContent": "Bráulio Borges não integrará mais equipe de Trabuco e Vilma Pinto é cotada , diz fonte",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-axlq49r",
+      "id": "gdelt-gc3u5bn",
       "title": "Trump conversa com Putin e diz ter  firme impressão  de que o russo quer paz na Ucrânia",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -726,11 +982,11 @@
       "publishedAtStr": "2026-12-30T17:00:00Z",
       "publishedAtTs": 1798650000000,
       "rawContent": "Trump conversa com Putin e diz ter  firme impressão  de que o russo quer paz na Ucrânia",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-x1c84js",
+      "id": "gdelt-zi759l9",
       "title": "A reação de Kim Jong - un ao ataque dos EUA a Cuba :  Violação bárbara",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -742,11 +998,75 @@
       "publishedAtStr": "2026-12-30T17:00:00Z",
       "publishedAtTs": 1798650000000,
       "rawContent": "A reação de Kim Jong - un ao ataque dos EUA a Cuba :  Violação bárbara",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-op08w5w",
+      "id": "gdelt-coy73mm",
+      "title": "Calor leva a quase 10 mil atendimentos médicos no Rio em dez dias",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/sociedade/calor-leva-a-quase-10-mil-atendimentos-medicos-no-rio-em-dez-dias/",
+      "publishedAtStr": "2026-12-30T17:00:00Z",
+      "publishedAtTs": 1798650000000,
+      "rawContent": "Calor leva a quase 10 mil atendimentos médicos no Rio em dez dias",
+      "linkStatus": "active",
+      "lastChecked": 1798666854999
+    },
+    {
+      "id": "gdelt-porw6km",
+      "title": "Pernil suíno assado : aprenda a deixar a carne macia e suculenta para o Ano - Novo",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/receitas/pernil-suino-assado-aprenda-a-deixar-a-carne-macia-e-suculenta-para-o-ano-novo/",
+      "publishedAtStr": "2026-12-30T17:00:00Z",
+      "publishedAtTs": 1798650000000,
+      "rawContent": "Pernil suíno assado : aprenda a deixar a carne macia e suculenta para o Ano - Novo",
+      "linkStatus": "active",
+      "lastChecked": 1798666854999
+    },
+    {
+      "id": "gdelt-stu8dr8",
+      "title": "Com IA , empresa do Recife eleva receita por funcionário em 48 %",
+      "sourceName": "CartaCapital",
+      "sourceUrl": "https://www.cartacapital.com.br/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://www.cartacapital.com.br/do-micro-ao-macro/ia-empresa-recife-receita-funcionario/",
+      "publishedAtStr": "2026-12-30T17:00:00Z",
+      "publishedAtTs": 1798650000000,
+      "rawContent": "Com IA , empresa do Recife eleva receita por funcionário em 48 %",
+      "linkStatus": "active",
+      "lastChecked": 1798666854999
+    },
+    {
+      "id": "gdelt-h20p0f5",
+      "title": "Chefe de IA da Meta pede desculpas após chamar humanos de  estúpidos",
+      "sourceName": "Veja Mundo",
+      "sourceUrl": "https://veja.abril.com.br/mundo/",
+      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
+      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
+      "country": "Brasil",
+      "paywall": true,
+      "originalUrl": "https://veja.abril.com.br/mundo/chefe-de-ia-da-meta-pede-desculpas-apos-chamar-humanos-de-estupidos/",
+      "publishedAtStr": "2026-12-30T17:00:00Z",
+      "publishedAtTs": 1798650000000,
+      "rawContent": "Chefe de IA da Meta pede desculpas após chamar humanos de  estúpidos",
+      "linkStatus": "active",
+      "lastChecked": 1798666854999
+    },
+    {
+      "id": "gdelt-kitpe2y",
       "title": "Forças Armadas de Cuba , antes temidas , hoje enfrentam dificuldades até para conseguir combustível",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -758,11 +1078,11 @@
       "publishedAtStr": "2026-12-30T16:45:00Z",
       "publishedAtTs": 1798649100000,
       "rawContent": "Forças Armadas de Cuba , antes temidas , hoje enfrentam dificuldades até para conseguir combustível",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-aojcata",
+      "id": "gdelt-ls604m4",
       "title": "Cade aprova sem restrições compra da marca Nutrella pela Panco",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -774,11 +1094,11 @@
       "publishedAtStr": "2026-12-30T16:00:00Z",
       "publishedAtTs": 1798646400000,
       "rawContent": "Cade aprova sem restrições compra da marca Nutrella pela Panco",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-c4zaaa3",
+      "id": "gdelt-pvzqgk5",
       "title": "Em meio a bombardeio russo , Trump diz que Putin quer pôr fim à guerra na Ucrânia",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -790,11 +1110,11 @@
       "publishedAtStr": "2026-12-30T16:00:00Z",
       "publishedAtTs": 1798646400000,
       "rawContent": "Em meio a bombardeio russo , Trump diz que Putin quer pôr fim à guerra na Ucrânia",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-faff9js",
+      "id": "gdelt-o6xsdxy",
       "title": "PT leva Pedro Rousseff à comissão de ética por defender reduo da maioridade penal",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -806,11 +1126,11 @@
       "publishedAtStr": "2026-12-30T16:00:00Z",
       "publishedAtTs": 1798646400000,
       "rawContent": "PT leva Pedro Rousseff à comissão de ética por defender reduo da maioridade penal",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-go1mk9d",
+      "id": "gdelt-gctskxe",
       "title": "Estudar nos EUA ficou mais difícil ? Veja os destinos de intercâmbio em alta para 2027",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -822,11 +1142,11 @@
       "publishedAtStr": "2026-12-30T16:00:00Z",
       "publishedAtTs": 1798646400000,
       "rawContent": "Estudar nos EUA ficou mais difícil ? Veja os destinos de intercâmbio em alta para 2027",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-dndd5b8",
+      "id": "gdelt-inu3bb8",
       "title": "Chefe de IA da Meta pede desculpas após dizer que humanos são burros",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -839,10 +1159,10 @@
       "publishedAtTs": 1798646400000,
       "rawContent": "Chefe de IA da Meta pede desculpas após dizer que humanos são burros",
       "linkStatus": "unknown",
-      "lastChecked": null
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-nq9wv8u",
+      "id": "gdelt-wqa0xwz",
       "title": "Milei , Bukele e Espriella apoiam Trump e Rubio no ataque à Cuba",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -854,11 +1174,11 @@
       "publishedAtStr": "2026-12-30T15:45:00Z",
       "publishedAtTs": 1798645500000,
       "rawContent": "Milei , Bukele e Espriella apoiam Trump e Rubio no ataque à Cuba",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-3afaog5",
+      "id": "gdelt-hkkhggr",
       "title": "Tráfego só de carros elétricos corta quase pela metade o ruído em cruzamentos",
       "sourceName": "CartaCapital",
       "sourceUrl": "https://www.cartacapital.com.br/",
@@ -870,11 +1190,11 @@
       "publishedAtStr": "2026-12-30T15:45:00Z",
       "publishedAtTs": 1798645500000,
       "rawContent": "Tráfego só de carros elétricos corta quase pela metade o ruído em cruzamentos",
-      "linkStatus": "unknown",
-      "lastChecked": null
+      "linkStatus": "active",
+      "lastChecked": 1798682705848
     },
     {
-      "id": "gdelt-qbfvi6u",
+      "id": "gdelt-rr3g2in",
       "title": "Cardeal espanhol acusado de abusar de mulheres deixa o cargo de arcebispo",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -890,7 +1210,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-brvz7jj",
+      "id": "gdelt-ih5h48g",
       "title": "Trump relembra fracasso de Kennedy na Baía dos Porcos e ressalta  sucesso  de seu ataque",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -906,7 +1226,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-872h2p9",
+      "id": "gdelt-0574nja",
       "title": "Ganhou na Mega da Virada ? Veja como retirar o prêmio e qual é o prazo",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -922,7 +1242,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-qfgojmh",
+      "id": "gdelt-cz9mzpq",
       "title": "32 ativos mais que dobram volume de negociação na B3 em 2026 ; veja quais",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -938,7 +1258,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-0kbdlmx",
+      "id": "gdelt-xfebkug",
       "title": "STF acaba com auxílio - reforço escolar para servidores da Assembleia do Rio",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -954,7 +1274,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-z8h60tm",
+      "id": "gdelt-dsa0l84",
       "title": "Ata do Fed deve detalhar debate sobre inflação e mudanças econômicas de longo prazo",
       "sourceName": "InfoMoney",
       "sourceUrl": "https://www.infomoney.com.br/",
@@ -970,7 +1290,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-69jy9h1",
+      "id": "gdelt-mxgxujx",
       "title": "Crítico de Trump , papa Leão XIV quebra o silêncio sobre ataque dos EUA a Cuba",
       "sourceName": "Veja Mundo",
       "sourceUrl": "https://veja.abril.com.br/mundo/",
@@ -986,7 +1306,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-8fyiorw",
+      "id": "gdelt-aq1jllx",
       "title": "Papa defende diálogo urgente entre EUA e Cuba e pede respeito à soberania cubana",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -1002,7 +1322,7 @@
       "lastChecked": 1798645419507
     },
     {
-      "id": "gdelt-7ag8gjo",
+      "id": "gdelt-w9mme5k",
       "title": "Canadá , Brasil e México se uniram em defesa de Cuba contra Trump . Entenda o porquê dessa estratégia",
       "sourceName": "Estadão Internacional",
       "sourceUrl": "https://www.estadao.com.br/internacional/",
@@ -1014,342 +1334,6 @@
       "publishedAtStr": "2026-12-30T10:00:00Z",
       "publishedAtTs": 1798624800000,
       "rawContent": "Canadá , Brasil e México se uniram em defesa de Cuba contra Trump . Entenda o porquê dessa estratégia",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-fmb27s3",
-      "title": "Lula conversa por telefone com ditador de Cuba e critica EUA e Conselho de Segurança da ONU",
-      "sourceName": "Estadão Internacional",
-      "sourceUrl": "https://www.estadao.com.br/internacional/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.estadao.com.br/internacional/lula-conversa-por-telefone-com-presidente-de-cuba-e-critica-eua-e-conselho-de-seguranca-da-onu/",
-      "publishedAtStr": "2026-12-30T01:30:00Z",
-      "publishedAtTs": 1798594200000,
-      "rawContent": "Lula conversa por telefone com ditador de Cuba e critica EUA e Conselho de Segurança da ONU",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-e5e3eo3",
-      "title": "Trump afirma que Rubio está tendo  conversas extremamente boa com Cuba",
-      "sourceName": "Estadão Internacional",
-      "sourceUrl": "https://www.estadao.com.br/internacional/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal tradicional de geopolítica - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.estadao.com.br/internacional/trump-afirma-que-rubio-esta-tendo-conversas-extremamente-boas-com-cuba/",
-      "publishedAtStr": "2026-12-30T01:30:00Z",
-      "publishedAtTs": 1798594200000,
-      "rawContent": "Trump afirma que Rubio está tendo  conversas extremamente boa com Cuba",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-mhi5b5f",
-      "title": "Lula telefona para o presidente de Cuba , presta solidariedade e critica omissão da ONU",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/politica/lula-telefona-para-o-presidente-de-cuba-presta-solidariedade-e-critica-omissao-da-onu/",
-      "publishedAtStr": "2026-12-30T01:30:00Z",
-      "publishedAtTs": 1798594200000,
-      "rawContent": "Lula telefona para o presidente de Cuba , presta solidariedade e critica omissão da ONU",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-occm1xk",
-      "title": "Os melhores e os piores pregões do Ibovespa em 2026 ; veja lista",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/mercados/os-melhores-e-os-piores-pregoes-do-ibovespa-em-2026-veja-lista/",
-      "publishedAtStr": "2026-12-30T01:15:00Z",
-      "publishedAtTs": 1798593300000,
-      "rawContent": "Os melhores e os piores pregões do Ibovespa em 2026 ; veja lista",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-fvfzcic",
-      "title": "Bráulio Borges desiste de cargo na equipe de Trabuco na Fazenda 6 dias após anúncio",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/politica/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco-na-fazenda-6-dias-apos-anuncio/",
-      "publishedAtStr": "2026-12-30T01:15:00Z",
-      "publishedAtTs": 1798593300000,
-      "rawContent": "Bráulio Borges desiste de cargo na equipe de Trabuco na Fazenda 6 dias após anúncio",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-4n8hg87",
-      "title": "O que Lula falou para o presidente de Cuba em telefonema após o ataque dos EUA",
-      "sourceName": "Veja Mundo",
-      "sourceUrl": "https://veja.abril.com.br/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://veja.abril.com.br/mundo/o-que-lula-falou-para-o-presidente-de-cuba-em-telefonema-apos-o-ataque-dos-eua/",
-      "publishedAtStr": "2026-12-30T00:45:00Z",
-      "publishedAtTs": 1798591500000,
-      "rawContent": "O que Lula falou para o presidente de Cuba em telefonema após o ataque dos EUA",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-p5w1cbt",
-      "title": "Aes do BB disparam com mudança no comando do banco no foco",
-      "sourceName": "Valor Econômico",
-      "sourceUrl": "https://valor.globo.com/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornal diário financeiro - Conteúdo sob assinatura",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://valor.globo.com/financas/noticia/2026/12/29/aes-do-bb-avanam-mais-de-1-pontos-percentuais-com-notcia-sobre-mudana-no-comando-do-banco.ghtml",
-      "publishedAtStr": "2026-12-29T22:30:00Z",
-      "publishedAtTs": 1798583400000,
-      "rawContent": "Aes do BB disparam com mudança no comando do banco no foco",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-1aw0nrx",
-      "title": "Rolinhos de abobrinha com queijo feta : aperitivo leve e saboroso para as festas de fim de ano",
-      "sourceName": "CartaCapital",
-      "sourceUrl": "https://www.cartacapital.com.br/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Jornalismo progressista - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://www.cartacapital.com.br/receitas/rolinhos-de-abobrinha-com-queijo-feta-aperitivo-leve-e-saboroso-para-as-festas-de-fim-de-ano/",
-      "publishedAtStr": "2026-12-29T22:30:00Z",
-      "publishedAtTs": 1798583400000,
-      "rawContent": "Rolinhos de abobrinha com queijo feta : aperitivo leve e saboroso para as festas de fim de ano",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-x5pj53e",
-      "title": "Ibovespa fecha em alta com apoio de Petrobras , mas volume reduzido",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/mercados/ibovespa-fecha-em-alta-com-apoio-de-petrobras-mas-volume-reduzido/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Ibovespa fecha em alta com apoio de Petrobras , mas volume reduzido",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-q55psfq",
-      "title": "Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/brasil/quatro-caixas-sem-identificacao-surgem-em-praia-de-natal-e-intrigam-moradores/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Quatro caixas sem identificação surgem em praia de Natal e intrigam moradores",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-vglenmo",
-      "title": "Ex - presidente José Sarney se mantém estável e pode deixar a UTI , diz assessoria",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/politica/ex-presidente-jose-sarney-se-mantem-estavel-e-pode-deixar-a-uti-diz-assessoria/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Ex - presidente José Sarney se mantém estável e pode deixar a UTI , diz assessoria",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-oxjrxw2",
-      "title": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça , dizem jornais",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/politica/lula-escolhe-marco-aurelio-de-carvalho-para-o-ministerio-da-justica-dizem-jornais/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça , dizem jornais",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-wdiyzo1",
-      "title": "Quem é Rossano Maranhão , indicado por Lula para voltar ao comando do Banco do Brasil",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/perfil/rossano-maranhao/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Quem é Rossano Maranhão , indicado por Lula para voltar ao comando do Banco do Brasil",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-zsfta47",
-      "title": "Mudança de regra pode reduzir prêmio da Mega da Virada em R$ 40 mi ; entenda a disputa",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/minhas-financas/mudanca-de-regra-pode-reduzir-premio-em-r-40-milhoes-entenda-a-disputa/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Mudança de regra pode reduzir prêmio da Mega da Virada em R$ 40 mi ; entenda a disputa",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-yt2z94l",
-      "title": "Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/economia/brasil-inicia-procedimentos-para-acionar-a-lei-de-reciprocidade-contra-a-ue/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Brasil inicia processo de reciprocidade contra UE por embargo a carnes e mel",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-obvftev",
-      "title": "Lula indica Rossano Maranhão para presidir o BB ( BBAS3 ) no lugar de Tarciana Medeiros",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-anuncia-indicacao-de-rossano-maranhao-como-ceo/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Lula indica Rossano Maranhão para presidir o BB ( BBAS3 ) no lugar de Tarciana Medeiros",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-3rde4kz",
-      "title": "Putin pede desculpas por míssil russo abatido sobre a Finlândia ; entenda",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/business/global/putin-pede-desculpas-por-missil-russo-abatido-sobre-a-finlandia-entenda/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Putin pede desculpas por míssil russo abatido sobre a Finlândia ; entenda",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-69piuh0",
-      "title": "OAB apoia proposta de Fachin para limitar decisões monocráticas no STF",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/politica/oab-apoia-proposta-de-fachin-para-limitar-decisoes-monocraticas-no-stf/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "OAB apoia proposta de Fachin para limitar decisões monocráticas no STF",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-fyty3qu",
-      "title": "Onda de calor deve persistir até 7 de janeiro em partes de SP e de outros estados",
-      "sourceName": "InfoMoney",
-      "sourceUrl": "https://www.infomoney.com.br/",
-      "sourceType": "Imprensa Comercial Brasileira",
-      "sourceEditorial": "Portal especializado em mercados e economia global",
-      "country": "Brasil",
-      "paywall": false,
-      "originalUrl": "https://www.infomoney.com.br/brasil/onda-de-calor-deve-persistir-ate-7-de-janeiro-em-partes-de-sp-e-de-outros-estados/",
-      "publishedAtStr": "2026-12-29T22:00:00Z",
-      "publishedAtTs": 1798581600000,
-      "rawContent": "Onda de calor deve persistir até 7 de janeiro em partes de SP e de outros estados",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-u3m3uw5",
-      "title": "Rei da Espanha indica líder conservador para assumir governo com apoio da extrema direita",
-      "sourceName": "Veja Mundo",
-      "sourceUrl": "https://veja.abril.com.br/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://veja.abril.com.br/mundo/rei-da-espanha-indica-lider-conservador-para-assumir-governo-com-apoio-da-extrema-direita/",
-      "publishedAtStr": "2026-12-29T21:45:00Z",
-      "publishedAtTs": 1798580700000,
-      "rawContent": "Rei da Espanha indica líder conservador para assumir governo com apoio da extrema direita",
-      "linkStatus": "active",
-      "lastChecked": 1798645419507
-    },
-    {
-      "id": "gdelt-ge1s21q",
-      "title": "Ucrânia teme que ataques dos EUA a Cuba desviem ateno da guerra",
-      "sourceName": "Veja Mundo",
-      "sourceUrl": "https://veja.abril.com.br/mundo/",
-      "sourceType": "Imprensa Comercial (Assinatura/Paywall)",
-      "sourceEditorial": "Revista semanal - Conteúdo sob assinatura parcial",
-      "country": "Brasil",
-      "paywall": true,
-      "originalUrl": "https://veja.abril.com.br/mundo/ucrania-teme-que-ataques-dos-eua-a-cuba-desviem-atencao-da-guerra/",
-      "publishedAtStr": "2026-12-29T21:45:00Z",
-      "publishedAtTs": 1798580700000,
-      "rawContent": "Ucrânia teme que ataques dos EUA a Cuba desviem ateno da guerra",
       "linkStatus": "active",
       "lastChecked": 1798645419507
     }
